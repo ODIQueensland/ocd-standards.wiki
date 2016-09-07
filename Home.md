@@ -9,6 +9,7 @@ Resources
 * [GTFS Specification](https://developers.google.com/transit/gtfs/reference/)
 * [Specifications](http://specs.frictionlessdata.io/) on Frictionlessdata.io
 * [DataPackagist](http://datapackagist.okfnlabs.org/) a tool to make and validate data packages
+* [DataPackage and schemas](https://github.com/Stephen-Gates/GTFS) for South East Queensland GTFS data.
 * [Open Street Map Project Disabilities](http://wiki.openstreetmap.org/wiki/Disabilities)
 * [Open Street Map Features (General)](http://wiki.openstreetmap.org/wiki/Map_Features#Properties)
 * [Wheelchair Routing](http://wiki.openstreetmap.org/wiki/Wheelchair_routing) (Beta of tags to support a routing algorithm for wheelchair disability)
