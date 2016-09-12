@@ -14,18 +14,24 @@ We're endeavouring to extend the standards to better support accessibility. We'r
 
 ## Data
 Sources of data about public transport accessibility: 
+
 ### Bus Stops
 * Brisbane [data](https://www.data.brisbane.qld.gov.au/data/dataset/brisbane-bus-stops) includes accessibility attributes
 * Logan [data](http://data.logancity.opendata.arcgis.com/datasets/8efb9f4ee7b043b58812edf0491d6436_115)
-* Sunshine Coast bus stop data for bus stops [with shelter](https://data.sunshinecoast.qld.gov.au/Transportation/Bus-Stops-With-Shelter-Sunshine-Coast/ryxk-xmsx) and [without shelter](https://data.sunshinecoast.qld.gov.au/Transportation/Sunshine-Coast-Bus-Stops-No-Shelter-/h88z-5au2). Data includes DDA Compliant attributes (assume DDA is Disability Discrimination Act)
+* Sunshine Coast bus stop data for bus stops [with shelter](https://data.sunshinecoast.qld.gov.au/Transportation/Bus-Stops-With-Shelter-Sunshine-Coast/ryxk-xmsx) and [without shelter](https://data.sunshinecoast.qld.gov.au/Transportation/Sunshine-Coast-Bus-Stops-No-Shelter-/h88z-5au2). Data includes DDA Compliant attribute (assume DDA is Disability Discrimination Act)
+
 ### Busway Stations 
 * Translink [statement](http://translink.com.au/travel-with-us/accessibility).  
+
 ### CityCat Terminals [map](http://translink.com.au/sites/default/files/assets/resources/travel-information/network-information/maps/150701-ferry-network-map.pdf), [data](https://www.data.brisbane.qld.gov.au/data/dataset/ferry-terminals)
+
 ### Train Stations
 * Queensland Rail [web page](http://www.queenslandrail.com.au/forcustomers/access/station-access-guide)
+
 ### Tram Stations
 * Gold Coast G:link [statement](http://translink.com.au/travel-with-us/accessibility)
 
+### All stops
 The [GTFS specification for stops](https://developers.google.com/transit/gtfs/reference/stops-file) allows a wheelchair boarding attribute to be encoded. These codes are not present in the TransLink [GTFS data](https://data.qld.gov.au/dataset?q=gtfs).
 
 ## Data Packages
