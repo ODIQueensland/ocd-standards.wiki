@@ -11,8 +11,8 @@ We're endeavouring to extend the standards to better support accessibility. We'r
 * [wheelmap.org](http://wheelmap.org/en/map#/?lat=-27.471058039592176&lon=153.02809238433838&q=Brisbane%2BCity%2BHall&zoom=15) (The current tagged Wheelmap overlay for Open Street Map with the extended tags for wheelchair access and toilets). The routing attributes have not been implemented into an algorithm for this map version. There were betas for some towns in Germany.
 * [BrisAccess](http://2015.hackerspace.govhack.org/content/brisaccess)
 
-## Data
-Sources of data about public transport accessibility: 
+## Accessibility Information
+Sources of information about public transport accessibility in Queensland: 
 
 ### Bus Stops
 * Brisbane [data](https://www.data.brisbane.qld.gov.au/data/dataset/brisbane-bus-stops) includes accessibility attributes
