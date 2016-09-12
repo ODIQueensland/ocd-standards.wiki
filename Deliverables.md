@@ -1,7 +1,7 @@
 Suggested project deliverables include:
 
 ## A data specification
-* The specification will be informed by requirements and user stories
+* The specification will be informed by [requirements, user stories, and other works](https://github.com/ODIQueensland/ocd-standards/wiki/Accessibility-Data-Standard).
 * The specification will extend existing open council data standards to support accessibility to community facilities and the transport network
 
 ## Data
@@ -22,6 +22,5 @@ Suggested project deliverables include:
 * one or more software implementations that demonstrate the value gained from using the standard data sources
   * CISS implementation
   * other projects via engagement with the developer community 
-
 
 
