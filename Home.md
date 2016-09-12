@@ -12,6 +12,9 @@ Suggested project deliverables include:
   * code that uses the public transport stop accessibility data to enhance the GTFS stops.txt data with the wheelchair boarding attribute.
   * data package for enhanced GTFS data (including appropriate licensing)
   * publish enhanced data as beta and seek feedback from developers
+* one or more software implementations using the standard data sources
+  * CISS implementation
+  * other projects?
 
 ## Resources
 * [Open Council Standards](http://standards.opencouncildata.org/)
