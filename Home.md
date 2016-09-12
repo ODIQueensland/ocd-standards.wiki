@@ -35,7 +35,7 @@ Sources of data about public transport accessibility:
 * Gold Coast G:link [statement](http://translink.com.au/travel-with-us/accessibility)
 
 ### All stops
-The [GTFS specification for stops](https://developers.google.com/transit/gtfs/reference/stops-file) allows a wheelchair boarding attribute to be encoded. These codes are not present in the TransLink [GTFS data](https://data.qld.gov.au/dataset?q=gtfs).
+*  The [GTFS specification for stops](https://developers.google.com/transit/gtfs/reference/stops-file) allows a wheelchair boarding attribute to be encoded. These codes are not present in the TransLink [GTFS data](https://data.qld.gov.au/dataset?q=gtfs).
 
 ## Data Packages
 * [DataPackage and schemas](https://github.com/Stephen-Gates/GTFS) for South East Queensland GTFS data.
