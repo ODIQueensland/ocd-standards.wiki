@@ -24,7 +24,7 @@ Sources of data about public transport accessibility:
 * Sunshine Coast bus stop data for bus stops [with shelter](https://data.sunshinecoast.qld.gov.au/Transportation/Bus-Stops-With-Shelter-Sunshine-Coast/ryxk-xmsx) and [without shelter](https://data.sunshinecoast.qld.gov.au/Transportation/Sunshine-Coast-Bus-Stops-No-Shelter-/h88z-5au2). Data includes DDA Compliant attribute (assume DDA is Disability Discrimination Act)
 
 ### Busway Stations 
-* Translink [statement](http://translink.com.au/travel-with-us/accessibility).  
+* Translink [statement](http://translink.com.au/travel-with-us/accessibility) and [maps](http://translink.com.au/plan-your-journey/maps)
 
 ### Ferry Terminals 
 * CityCat [map](http://translink.com.au/sites/default/files/assets/resources/travel-information/network-information/maps/150701-ferry-network-map.pdf) and [data](https://www.data.brisbane.qld.gov.au/data/dataset/ferry-terminals)
