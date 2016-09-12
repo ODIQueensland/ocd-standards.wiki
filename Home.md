@@ -7,6 +7,8 @@ We're endeavouring to extend the standards to better support accessibility. We'r
 * [BCC Accessibility Open Data presentation](https://drive.google.com/open?id=0B6_FgKh0OhjbNDRwNGtBNjdiSXM)
 * [CISS Publishing Point-based open data](https://drive.google.com/open?id=0B6_FgKh0OhjbX2hjU29ka1ZmMXc)
 * [GTFS Specification](https://developers.google.com/transit/gtfs/reference/)
+
+## Other Projects
 * [Open Street Map Project Disabilities](http://wiki.openstreetmap.org/wiki/Disabilities)
 * [Open Street Map Features (General)](http://wiki.openstreetmap.org/wiki/Map_Features#Properties)
 * [Wheelchair Routing](http://wiki.openstreetmap.org/wiki/Wheelchair_routing) (Beta of tags to support a routing algorithm for wheelchair disability)
