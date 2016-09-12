@@ -25,7 +25,8 @@ Sources of data about public transport accessibility:
 ### Busway Stations 
 * Translink [statement](http://translink.com.au/travel-with-us/accessibility).  
 
-### CityCat Terminals [map](http://translink.com.au/sites/default/files/assets/resources/travel-information/network-information/maps/150701-ferry-network-map.pdf), [data](https://www.data.brisbane.qld.gov.au/data/dataset/ferry-terminals)
+### Ferry Terminals 
+* CityCat [map](http://translink.com.au/sites/default/files/assets/resources/travel-information/network-information/maps/150701-ferry-network-map.pdf) and [data](https://www.data.brisbane.qld.gov.au/data/dataset/ferry-terminals)
 
 ### Train Stations
 * Queensland Rail [web page](http://www.queenslandrail.com.au/forcustomers/access/station-access-guide)
