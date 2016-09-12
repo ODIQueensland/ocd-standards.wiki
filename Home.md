@@ -7,9 +7,6 @@ We're endeavouring to extend the standards to better support accessibility. We'r
 * [BCC Accessibility Open Data presentation](https://drive.google.com/open?id=0B6_FgKh0OhjbNDRwNGtBNjdiSXM)
 * [CISS Publishing Point-based open data](https://drive.google.com/open?id=0B6_FgKh0OhjbX2hjU29ka1ZmMXc)
 * [GTFS Specification](https://developers.google.com/transit/gtfs/reference/)
-* [Specifications](http://specs.frictionlessdata.io/) on Frictionlessdata.io
-* [DataPackagist](http://datapackagist.okfnlabs.org/) a tool to make and validate data packages
-* [DataPackage and schemas](https://github.com/Stephen-Gates/GTFS) for South East Queensland GTFS data.
 * [Open Street Map Project Disabilities](http://wiki.openstreetmap.org/wiki/Disabilities)
 * [Open Street Map Features (General)](http://wiki.openstreetmap.org/wiki/Map_Features#Properties)
 * [Wheelchair Routing](http://wiki.openstreetmap.org/wiki/Wheelchair_routing) (Beta of tags to support a routing algorithm for wheelchair disability)
@@ -30,3 +27,8 @@ Sources of data about public transport accessibility:
   * Gold Coast G:link [statement](http://translink.com.au/travel-with-us/accessibility)
 
 The [GTFS specification for stops](https://developers.google.com/transit/gtfs/reference/stops-file) allows a wheelchair boarding attribute to be encoded. These codes are not present in the TransLink [GTFS data](https://data.qld.gov.au/dataset?q=gtfs).
+
+## Data Packages
+* [DataPackage and schemas](https://github.com/Stephen-Gates/GTFS) for South East Queensland GTFS data.
+* [Specifications](http://specs.frictionlessdata.io/) on Frictionlessdata.io
+* [DataPackagist](http://datapackagist.okfnlabs.org/) a tool to make and validate data packages
