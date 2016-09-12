@@ -16,7 +16,7 @@ We're endeavouring to extend the standards to better support accessibility. We'r
 * [wheelmap.org](http://wheelmap.org/en/map#/?lat=-27.471058039592176&lon=153.02809238433838&q=Brisbane%2BCity%2BHall&zoom=15) (The current tagged Wheelmap overlay for Open Street Map with the extended tags for wheelchair access and toilets). The routing attributes have not been implemented into an algorithm for this map version. There were betas for some towns in Germany.
 
 ## Data
-Source of data about public transport accessibility: 
+Sources of data about public transport accessibility: 
 * QR Train Stations
   * Queensland Rail [web page](http://www.queenslandrail.com.au/forcustomers/access/station-access-guide)
 * Busway Stations 
@@ -28,3 +28,5 @@ Source of data about public transport accessibility:
 * CityCat Terminals [map](http://translink.com.au/sites/default/files/assets/resources/travel-information/network-information/maps/150701-ferry-network-map.pdf), [data](https://www.data.brisbane.qld.gov.au/data/dataset/ferry-terminals)
 * Tram Stations
   * Gold Coast G:link [statement](http://translink.com.au/travel-with-us/accessibility)
+
+The [GTFS specification for stops](https://developers.google.com/transit/gtfs/reference/stops-file) allows a wheelchair boarding attribute to be encoded. These codes are not present in the TransLink [GTFS data](https://data.qld.gov.au/dataset?q=gtfs).
