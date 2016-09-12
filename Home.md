@@ -16,10 +16,8 @@ Suggested project deliverables include:
   * CISS implementation
   * other projects?
 
-## Resources
+## Existing Standards
 * [Open Council Standards](http://standards.opencouncildata.org/)
-* [BCC Accessibility Open Data presentation](https://drive.google.com/open?id=0B6_FgKh0OhjbNDRwNGtBNjdiSXM)
-* [CISS Publishing Point-based open data](https://drive.google.com/open?id=0B6_FgKh0OhjbX2hjU29ka1ZmMXc)
 * [GTFS Specification](https://developers.google.com/transit/gtfs/reference/)
 
 ## Other Projects
