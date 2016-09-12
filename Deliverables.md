@@ -11,7 +11,7 @@ Suggested project deliverables include:
 * a [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS)  
 
 ### GTFS Data
-* enhanced GTFS data that includes the GTFS stops.txt wheelchair boarding attribute.
+* enhanced GTFS data that includes the GTFS `stops.txt` `wheelchair boarding attribute`.
 * data package for enhanced GTFS data (including appropriate licensing)
 
 ### Community Facilities data
