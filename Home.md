@@ -2,6 +2,17 @@ Welcome to the ocd-standards wiki!
 
 We're endeavouring to extend the standards to better support accessibility. We're dropping our notes and thoughts in this Wiki.
 
+## Project Deliverables
+Suggested project deliverables include:
+* a data standard that extends existing open council data standards to support accessibility to community facilities and the transport network
+* data that implements the standard
+* a json table schema and data package for the data
+* a [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS)  
+* enhanced GTFS data 
+  * code that uses the public transport stop accessibility data to enhance the GTFS stops.txt data with the wheelchair boarding attribute.
+  * data package for enhanced GTFS data (including appropriate licensing)
+  * publish enhanced data as beta and seek feedback from developers
+
 ## Resources
 * [Open Council Standards](http://standards.opencouncildata.org/)
 * [BCC Accessibility Open Data presentation](https://drive.google.com/open?id=0B6_FgKh0OhjbNDRwNGtBNjdiSXM)
