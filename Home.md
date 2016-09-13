@@ -23,7 +23,7 @@ Sources of information about public transport accessibility in Queensland:
 * TRANSLink data. (TRANSLink installs some bus stops.) 
 
 ### Busway Stations 
-* Translink [statement](http://translink.com.au/travel-with-us/accessibility) and [maps](http://translink.com.au/plan-your-journey/maps)
+* TRANSLink [statement](http://translink.com.au/travel-with-us/accessibility) and [maps](http://translink.com.au/plan-your-journey/maps)
 
 ### Ferry Terminals 
 * CityCat [map](http://translink.com.au/sites/default/files/assets/resources/travel-information/network-information/maps/150701-ferry-network-map.pdf) and [data](https://www.data.brisbane.qld.gov.au/data/dataset/ferry-terminals)
