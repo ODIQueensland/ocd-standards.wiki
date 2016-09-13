@@ -36,6 +36,6 @@ Public transport data and wheel chair accessibility shown in Apple Maps. [Limite
 ![Apple Maps Station Entry - Map View](https://drive.google.com/open?id=0B6_FgKh0OhjbeVVtNE02NkRBSE0)
 ![Apple Maps Station](https://drive.google.com/open?id=0B6_FgKh0OhjbVVU2cUMzTVNmSE0)
 ![Apple Maps Attribution Link](https://drive.google.com/open?id=0B6_FgKh0OhjbSm5XVU5VS2lob3c)
-![Apple Maps Attribution](https://drive.google.com/open?id=0B6_FgKh0OhjbVF95bGtWSEV6cFE)]
+![Apple Maps Attribution](https://drive.google.com/open?id=0B6_FgKh0OhjbVF95bGtWSEV6cFE)
 
 
