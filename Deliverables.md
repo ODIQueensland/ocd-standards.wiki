@@ -23,19 +23,3 @@ Suggested project deliverables include:
   * CISS implementation
   * other projects via engagement with the developer community 
 
-## Future production implementations
-Not a project deliverable but one thing leads to another...
-
-### Google Maps
-Wheel chair accessibility shown in Google Maps. (Find example implementation)
-
-### Apple Maps
-Public transport data and wheel chair accessibility shown in Apple Maps. [Limited Global implementations](http://www.apple.com/au/ios/feature-availability/#maps-transit)
-
-![Apple Maps Station - Map View](https://drive.google.com/open?id=0B6_FgKh0OhjbSFVMZ1d2NWhsYVk)
-![Apple Maps Station Entry - Map View](https://drive.google.com/open?id=0B6_FgKh0OhjbeVVtNE02NkRBSE0)
-![Apple Maps Station](https://drive.google.com/open?id=0B6_FgKh0OhjbVVU2cUMzTVNmSE0)
-![Apple Maps Attribution Link](https://drive.google.com/open?id=0B6_FgKh0OhjbSm5XVU5VS2lob3c)
-![Apple Maps Attribution](https://drive.google.com/open?id=0B6_FgKh0OhjbVF95bGtWSEV6cFE)
-
-
