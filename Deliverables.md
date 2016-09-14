@@ -1,8 +1,9 @@
+## BCC & Communities proposal
+Proposal on [work areas and approach](https://drive.google.com/open?id=0B6_FgKh0OhjbS0xPVXk1eFdnSlk)
+
+## Stephen's suggestion
+
 Suggested project deliverables include:
-
-## Documents
-* Proposal from BCC on [work areas and approach](https://drive.google.com/open?id=0B6_FgKh0OhjbS0xPVXk1eFdnSlk)
-
 ## Data specification
 * The specification will be informed by [requirements, user stories, and other works](https://github.com/ODIQueensland/ocd-standards/wiki/Accessibility-Data-Standard).
 * The specification will extend existing open council data standards to support accessibility to community facilities and the transport network
