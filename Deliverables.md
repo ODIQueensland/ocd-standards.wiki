@@ -1,7 +1,7 @@
-## BCC & Communities proposal
+# BCC & Communities proposal
 Proposal on [work areas and approach](https://drive.google.com/open?id=0B6_FgKh0OhjbS0xPVXk1eFdnSlk)
 
-## Stephen's suggestion
+# Stephen's suggestion
 
 Suggested project deliverables include:
 ## Data specification
