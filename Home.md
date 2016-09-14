@@ -3,6 +3,7 @@ We're endeavouring to extend the standards to better support accessibility. We'r
 ## Existing Standards
 * [Open Council Standards](http://standards.opencouncildata.org/)
 * [GTFS Specification](https://developers.google.com/transit/gtfs/reference/)
+* BCC [Analysis of Toilet Standards](https://drive.google.com/open?id=0B6_FgKh0OhjbMFRiN1JadVFTLUE)
 
 ## Other Projects
 * [Open Street Map Project Disabilities](http://wiki.openstreetmap.org/wiki/Disabilities)
