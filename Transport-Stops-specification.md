@@ -51,10 +51,14 @@ Sources of information about public transport accessibility in Queensland:
 
 # 2. Define specification
 The specification will be:
-- contributed to Open Council Data Standards
-- defined as a data package and json table schema. [Specifications](http://specs.frictionlessdata.io/) on Frictionlessdata.io
+  - contributed to [Open Council Standards](http://standards.opencouncildata.org/) to encourage use across all Australian Local Councils
+  - defined as a [data package](http://specs.frictionlessdata.io/data-packages/) and [json table schema](http://specs.frictionlessdata.io/json-table-schema/).
+
 
 # 3. Publish data
+- Transport stops assets owners will publish their stops data to the standard and using identifiers that make it easy to link to the TMR GTFS data.
+- TMR publishes a [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS).
+- TMR derives the `wheelchair_boarding field` in the [GTFS stops.txt file](https://developers.google.com/transit/gtfs/reference/stops-file) from the Transport Stops data files and published an enhanced GTFS file.
 
 # 4. Use data
 Potential data consumers:
