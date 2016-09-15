@@ -10,6 +10,8 @@ It has 4. steps:
 4. [Use data]()
 
 # 1. Research specification
+- _Earl has a list_
+- [GTFS](https://developers.google.com/transit/gtfs/reference/) stops.txt
 
 ## Existing standards
 
