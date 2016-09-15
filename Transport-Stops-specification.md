@@ -4,10 +4,10 @@ Earl is leading this stream.
 
 It has 4. steps: 
 
-1. Research specification
-2. Define specification
-3. Publish data
-4. Use data
+1. [Research specification](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#1-research-specification)
+2. [Define specification]()
+3. [Publish data]()
+4. [Use data]()
 
 # 1. Research specification
 
@@ -55,8 +55,11 @@ The specification will be:
 # 4. Use data
 Potential data consumers:
 - [Community Information Support Services](http://www.communityinfo.org.au/)
-- Open Street Map
 - Google Maps
 - Apple Maps
-- BrisAccess
+- [Open Street Map Project Disabilities](http://wiki.openstreetmap.org/wiki/Disabilities)
+- [Open Street Map Features (General)](http://wiki.openstreetmap.org/wiki/Map_Features#Properties)
+- [Wheelchair Routing](http://wiki.openstreetmap.org/wiki/Wheelchair_routing) (Beta of tags to support a routing algorithm for wheelchair disability)
+- [wheelmap.org](http://wheelmap.org/en/map#/?lat=-27.471058039592176&lon=153.02809238433838&q=Brisbane%2BCity%2BHall&zoom=15) (The current tagged Wheelmap overlay for Open Street Map with the extended tags for wheelchair access and toilets). The routing attributes have not been implemented into an algorithm for this map version. There were betas for some towns in Germany.
+- [BrisAccess](http://2015.hackerspace.govhack.org/content/brisaccess)
 
