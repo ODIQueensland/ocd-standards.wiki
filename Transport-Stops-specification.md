@@ -15,6 +15,7 @@ It has 4. steps:
 - _Earl has a list_
 - [GTFS](https://developers.google.com/transit/gtfs/reference/) stops.txt
 - Transport for NSW [GTFS release notes](https://opendata.transport.nsw.gov.au/content/dam/apiportal/transportnsw/docs/TfNSW_GTFS_release_notes.pdf) clarifying their interpretation of some fields.
+- All public transport services, including associated infrastructure and public transport vehicles, are subject to the [Disability (Access to Premises – Buildings) Standards 2010 (Cwlth)](https://www.comlaw.gov.au/Details/F2011C00214) and the Transport Standards.
 
 ## Requirements / User stories
 - __As a__ publisher of GTFS data, __I want__ to derive the `wheelchair_boarding field` in the [GTFS stops.txt file](https://developers.google.com/transit/gtfs/reference/stops-file) from Transport Stops data __so that__ passengers planning their journey can know if a stop is wheelchair accessible. 
@@ -71,5 +72,4 @@ Potential data consumers:
 - [wheelmap.org](http://wheelmap.org/en/map#/?lat=-27.471058039592176&lon=153.02809238433838&q=Brisbane%2BCity%2BHall&zoom=15) (The current tagged Wheelmap overlay for Open Street Map with the extended tags for wheelchair access and toilets). The routing attributes have not been implemented into an algorithm for this map version. There were betas for some towns in Germany.
 - [BrisAccess](http://2015.hackerspace.govhack.org/content/brisaccess)
 * [Transport for NSW Accessibility apps](http://www.transportnsw.info/en/travelling-with-us/keep-updated/apps/accessibility.page) including [Metarove](https://metarove.com/) (consider doing a beta test).
-
 
