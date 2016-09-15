@@ -8,7 +8,7 @@
 - Proposal on [work areas and approach](https://drive.google.com/open?id=0B6_FgKh0OhjbS0xPVXk1eFdnSlk)
 - [Here's how](https://github.com/ODIQueensland/ocd-standards/wiki)
 
-## Actions for Meeting 3 (?? Oct 2016)
+## Actions for Meeting 3 (week of 10 Oct 2016)
 - Stephen to update Wiki (done)
 - Earl to schedule next meeting
 - Earl to lead [research into existing transport stops standards](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#1-research-specification)
