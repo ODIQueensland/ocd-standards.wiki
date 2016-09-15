@@ -17,5 +17,5 @@
   - Data custodians of this data to provide [examples of the existing data](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#existing-data). 
 - Jason and Stephen to continue to define [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS).
 - Andrew to enhance information on geographic data in consultation with Open Council Standards.
-- **Bonus Action** [Write schemas for other Open Council Data Standards](https://github.com/OpenCouncilData/ocd-standards/issues/7) and see collaborate on how this may be integrated into the OCD Standards.
+- **Bonus Action** [Write schemas for other Open Council Data Standards](https://github.com/OpenCouncilData/ocd-standards/issues/7) and collaborate on how this may be integrated into the OCD Standards.
 
