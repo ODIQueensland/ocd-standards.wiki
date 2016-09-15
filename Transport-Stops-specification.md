@@ -40,7 +40,7 @@ Sources of information about public transport accessibility in Queensland:
 * CityCat [map](http://translink.com.au/sites/default/files/assets/resources/travel-information/network-information/maps/150701-ferry-network-map.pdf) and [data](https://www.data.brisbane.qld.gov.au/data/dataset/ferry-terminals)
 
 ### Train Stations
-* Queensland Rail [web page](http://www.queenslandrail.com.au/forcustomers/access/station-access-guide)
+* Queensland Rail [web page](http://www.queenslandrail.com.au/forcustomers/access/station-access-guide), [PDF](http://www.queenslandrail.com.au/Customers/Stations%20and%20Maps/StationDocuments/QueenslandRail_StationAccessGuide_0615.pdf), [Data](https://docs.google.com/spreadsheets/d/1cbNotLbkLA2jLRQ8eWZpk60UBT6WMG1-vGQe_dXdKFI/edit?usp=sharing)
 
 ### Tram Stations
 * Gold Coast G:link [statement](http://translink.com.au/travel-with-us/accessibility)
@@ -71,6 +71,5 @@ Potential data consumers:
 - [wheelmap.org](http://wheelmap.org/en/map#/?lat=-27.471058039592176&lon=153.02809238433838&q=Brisbane%2BCity%2BHall&zoom=15) (The current tagged Wheelmap overlay for Open Street Map with the extended tags for wheelchair access and toilets). The routing attributes have not been implemented into an algorithm for this map version. There were betas for some towns in Germany.
 - [BrisAccess](http://2015.hackerspace.govhack.org/content/brisaccess)
 * [Transport for NSW Accessibility apps](http://www.transportnsw.info/en/travelling-with-us/keep-updated/apps/accessibility.page) including [Metarove](https://metarove.com/) (consider doing a beta test).
-
 
 
