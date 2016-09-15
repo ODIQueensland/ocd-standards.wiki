@@ -16,7 +16,6 @@ It has 4. steps:
 - [GTFS](https://developers.google.com/transit/gtfs/reference/) stops.txt
 
 ## Requirements / User stories
-## User stories
 - __As a__ publisher of GTFS data, __I want__ to derive the `wheelchair_boarding field` in the [GTFS stops.txt file](https://developers.google.com/transit/gtfs/reference/stops-file) from Transport Stops data __so that__ passengers planning their journey can know if a stop is wheelchair accessible. 
 
 ## Data custodians
