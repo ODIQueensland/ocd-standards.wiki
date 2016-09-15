@@ -4,10 +4,10 @@ We're doing this project in a number of stages. Stage 1 tackles accessibility of
 
 Each stage has four steps: 
 
-1. Research specification
-2. Define specification
-3. Publish data
-4. Use data
+1. Research existing standards
+2. Adopt a standard or define a new specification
+3. Publish data following the standard
+4. Use the standard data
 
 Each specification will be:
 - contributed to [Open Council Standards](http://standards.opencouncildata.org/) to encourage use across all Australian Local Councils
