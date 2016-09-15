@@ -18,12 +18,10 @@ Each phase has four steps:
 
 1. Research existing standards
 2. Adopt a standard or define a new specification
+  - contributed to [Open Council Standards](http://standards.opencouncildata.org/) to encourage use across all Australian Local Councils
+  - defined as a [data package](http://specs.frictionlessdata.io/data-packages/) and [json table schema](http://specs.frictionlessdata.io/json-table-schema/).
 3. Publish data following the standard
 4. Use the standard data
 
-Each specification will be:
-- contributed to [Open Council Standards](http://standards.opencouncildata.org/) to encourage use across all Australian Local Councils
-- defined as a data package and json table schema. ([Specifications](http://specs.frictionlessdata.io/)) 
 
-
-
+  
