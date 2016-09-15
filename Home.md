@@ -1,12 +1,17 @@
 We're endeavouring to extend the standards to better support accessibility. We're dropping our notes and thoughts in this Wiki.
 
-## Existing Standards
-* [Open Council Standards](http://standards.opencouncildata.org/)
-* [GTFS Specification](https://developers.google.com/transit/gtfs/reference/)
-* BCC [Analysis of Toilet Standards](https://drive.google.com/open?id=0B6_FgKh0OhjbMFRiN1JadVFTLUE)
+We're doing this project in a number of stages. Stage 1 tackles accessibility of [public transport stops](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification) and toilets](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification)
 
-## Other Projects
+Each stage has four steps: 
 
-* [Transport for NSW Accessibility apps](http://www.transportnsw.info/en/travelling-with-us/keep-updated/apps/accessibility.page) including [Metarove](https://metarove.com/) (consider doing a beta test).
-* Transport for NSW [GTFS release notes](https://opendata.transport.nsw.gov.au/content/dam/apiportal/transportnsw/docs/TfNSW_GTFS_release_notes.pdf)
+1. Research specification
+2. Define specification
+3. Publish data
+4. Use data
+
+Each specification will be:
+- contributed to [Open Council Standards](http://standards.opencouncildata.org/) to encourage use across all Australian Local Councils
+- defined as a data package and json table schema. ([Specifications](http://specs.frictionlessdata.io/)) 
+
+
 
