@@ -17,3 +17,7 @@ Public transport data and wheel chair accessibility shown in Apple Maps. [Limite
 
 (GitHub doesn't like links to images in Google Drive. To Do: move these images elsewhere)
 
+## Crowd-source data
+- rate a data entry
+- contribute data 
+
