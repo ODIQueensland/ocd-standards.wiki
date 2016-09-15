@@ -1,6 +1,6 @@
 This page contains stuff related to developing the Toilets specification. 
 
-Tracy is leading this stream. 
+Tracey is leading this stream. 
 
 It has 4. steps: 
 
