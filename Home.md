@@ -1,8 +1,20 @@
 We're endeavouring to extend existing standards to better support accessibility to community venues and the public transport network. We're dropping our notes and thoughts in this Wiki.
 
-We're doing this project in a number of stages. Stage 1 tackles accessibility of [public transport stops](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification) and [toilets](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification)
+We're doing this project in a number of phases. 
+- Phase 1 tackles accessibility of 
+  - [Public transport stops](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification) (bus, ferry, rail, tram)     
+  - [toilets](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification)
+- Phase 2 tackles 
+  - Parking (disabled on and off-street), 
+  - Public Amenities / Civic Venues (Libraries, community centres, venues for hire) 
+      - Accessibility of entrances
+      - Accessibility features (ramps, lifts, seating, wifi…)
+- Phase 3 tackles 
+  - the remaining Public Amenities / Civic Venues
+     - Access points (doorways, driveways)
+  - Routes between nodes (footpaths, pathways; e.g. disabled car park to community hall)
 
-Each stage has four steps: 
+Each phase has four steps: 
 
 1. Research existing standards
 2. Adopt a standard or define a new specification
