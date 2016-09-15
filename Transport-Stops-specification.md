@@ -46,7 +46,7 @@ Sources of information about public transport accessibility in Queensland:
 * Queensland Rail [web page](http://www.queenslandrail.com.au/forcustomers/access/station-access-guide), [PDF](http://www.queenslandrail.com.au/Customers/Stations%20and%20Maps/StationDocuments/QueenslandRail_StationAccessGuide_0615.pdf), [Data](https://docs.google.com/spreadsheets/d/1cbNotLbkLA2jLRQ8eWZpk60UBT6WMG1-vGQe_dXdKFI/edit?usp=sharing)
 
 ### Tram Stations
-* Gold Coast G:link [statement](http://translink.com.au/travel-with-us/accessibility)
+* Gold Coast G:link [web page](http://ridetheg.com.au/%EF%BF%BCriding-the-g/mobility-access/)
 
 ### All stops
 *  The [GTFS specification for stops](https://developers.google.com/transit/gtfs/reference/stops-file) allows a `wheelchair boarding attribute` to be encoded. This field is not present in the TransLink [GTFS data](https://data.qld.gov.au/dataset?q=gtfs).
