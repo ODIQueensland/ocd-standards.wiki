@@ -1,13 +1,13 @@
-Meeting 1 (18 Aug 2016)
+## Meeting 1 (18 Aug 2016)
 **Do we want to do this?** Yes!
 - [BCC Accessibility Open Data presentation](https://drive.google.com/open?id=0B6_FgKh0OhjbNDRwNGtBNjdiSXM)
 - [CISS Publishing Point-based open data](https://drive.google.com/open?id=0B6_FgKh0OhjbX2hjU29ka1ZmMXc)
 
-Meeting 2 (15 Sep 2016)
+## Meeting 2 (15 Sep 2016)
 **How will we do this?**
 - Proposal on [work areas and approach](https://drive.google.com/open?id=0B6_FgKh0OhjbS0xPVXk1eFdnSlk)
 
-Actions for Meeting 3 (?? Oct 2016)
+## Actions for Meeting 3 (?? Oct 2016)
 - Stephen to update Wiki (done)
 - Earl to schedule next meeting
 - Earl to lead [research into existing transport stops standards](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#1-research-specification) 
