@@ -28,8 +28,10 @@ Sources of information about toilets in Queensland:
 
 # 2. Define specification
 The specification will be:
-- contributed to Open Council Data Standards
-- defined as a data package and json table schema. ([Specifications](http://specs.frictionlessdata.io/)) 
+  - contributed to [Open Council Standards](http://standards.opencouncildata.org/) to encourage use across all Australian Local Councils
+  - defined as a [data package](http://specs.frictionlessdata.io/data-packages/) and [json table schema](http://specs.frictionlessdata.io/json-table-schema/).
+
+The specification is being drafted and commented on in this [Google Sheet](https://docs.google.com/spreadsheets/d/1TB4e6D-CJhfcFY5tt9iOnxf_MuGt4sbF_E9AMoLInjI/edit?usp=sharing).
 
 # 3. Publish data
 
