@@ -34,8 +34,14 @@ The specification will be:
 # 3. Publish data
 
 # 4. Use data
-Potential data consumers:
+## Potential data consumers:
 - [Community Information Support Services](http://www.communityinfo.org.au/)
 - [Open Street Map Project Disabilities](http://wiki.openstreetmap.org/wiki/Disabilities)
 - [Open Street Map Features (General)](http://wiki.openstreetmap.org/wiki/Map_Features#Properties)
+
+## Potential uses
+- show toilets on a map
+- find my nearest open toilet that fits my needs
+- rate the data
+- crowd-source the data
 
