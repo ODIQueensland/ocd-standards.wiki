@@ -1,0 +1,16 @@
+Meeting 1 (18 Aug 2016)
+**Do we want to do this?** Yes!
+- [BCC Accessibility Open Data presentation](https://drive.google.com/open?id=0B6_FgKh0OhjbNDRwNGtBNjdiSXM)
+- [CISS Publishing Point-based open data](https://drive.google.com/open?id=0B6_FgKh0OhjbX2hjU29ka1ZmMXc)
+
+Meeting 2 (15 Sep 2016)
+**How will we do this?**
+- Proposal on [work areas and approach](https://drive.google.com/open?id=0B6_FgKh0OhjbS0xPVXk1eFdnSlk)
+
+Actions for Meeting 3 (?? Oct 2016)
+- Stephen to update Wiki (done)
+- Earl to schedule next meeting
+- Earl to lead [research into existing transport stops standards](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#1-research-specification) 
+- Tracy to continue to lead [research into existing toilet stops standards] and start to [define a draft specification](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#2-define-specification)
+- Jason and Stephen to continue to define [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS).
+
