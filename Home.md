@@ -1,6 +1,6 @@
 We're endeavouring to extend existing standards to better support accessibility to community venues and the public transport network. We're dropping our notes and thoughts in this Wiki.
 
-We're doing this project in a number of stages. Stage 1 tackles accessibility of [public transport stops](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification) and toilets](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification)
+We're doing this project in a number of stages. Stage 1 tackles accessibility of [public transport stops](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification) and [toilets](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification)
 
 Each stage has four steps: 
 
