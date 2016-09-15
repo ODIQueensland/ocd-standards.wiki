@@ -35,7 +35,7 @@ Sources of information about public transport accessibility in Queensland:
 ### Bus Stops
 * Brisbane [data](https://www.data.brisbane.qld.gov.au/data/dataset/brisbane-bus-stops) includes accessibility attributes
 * Logan [data](http://data.logancity.opendata.arcgis.com/datasets/8efb9f4ee7b043b58812edf0491d6436_115)
-* Sunshine Coast bus stop data for bus stops [with shelter](https://data.sunshinecoast.qld.gov.au/Transportation/Bus-Stops-With-Shelter-Sunshine-Coast/ryxk-xmsx) and [without shelter](https://data.sunshinecoast.qld.gov.au/Transportation/Sunshine-Coast-Bus-Stops-No-Shelter-/h88z-5au2). Data includes DDA Compliant attribute (assume DDA is Disability Discrimination Act)
+* Sunshine Coast bus stop data for bus stops [with shelter](https://data.sunshinecoast.qld.gov.au/Transportation/Bus-Stops-With-Shelter-Sunshine-Coast/ryxk-xmsx) and [without shelter](https://data.sunshinecoast.qld.gov.au/Transportation/Sunshine-Coast-Bus-Stops-No-Shelter-/h88z-5au2). Data includes DDA Compliant attribute (assume DDA is [Disability Discrimination Act](https://www.legislation.gov.au/Details/C2016C00763))
 * TRANSLink data. (TRANSLink installs some bus stops.) 
 
 ### Busway Stations 
