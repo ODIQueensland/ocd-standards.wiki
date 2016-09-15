@@ -6,6 +6,7 @@
 ## Meeting 2 (15 Sep 2016)
 **How will we do this?**
 - Proposal on [work areas and approach](https://drive.google.com/open?id=0B6_FgKh0OhjbS0xPVXk1eFdnSlk)
+- [Here's how](https://github.com/ODIQueensland/ocd-standards/wiki)
 
 ## Actions for Meeting 3 (?? Oct 2016)
 - Stephen to update Wiki (done)
@@ -15,4 +16,5 @@
 - Tracy to continue to lead [research into existing toilet stops standards] and start to [define a draft specification](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#2-define-specification)
   - Data custodians of this data to provide [examples of the existing data](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#existing-data). 
 - Jason and Stephen to continue to define [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS).
+- Andrew to enhance information on geographic data in consultation with Open Council Standards.
 
