@@ -2,7 +2,8 @@ This page contains stuff related to developing the Transport Stops specification
 
 Earl is leading this stream. 
 
-It has 4. steps:
+It has 4. steps: 
+
 1. Research specification
 2. Define specification
 3. Publish data
