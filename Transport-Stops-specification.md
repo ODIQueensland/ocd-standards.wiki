@@ -59,8 +59,8 @@ The specification will be:
 # 4. Use data
 Potential data consumers:
 - [Community Information Support Services](http://www.communityinfo.org.au/)
-- Google Maps
-- Apple Maps
+- Wheel chair accessibility shown in Google Maps. (Find example implementation)
+- Apple Maps - [limited Global implementations](http://www.apple.com/au/ios/feature-availability/#maps-transit)
 - [Open Street Map Project Disabilities](http://wiki.openstreetmap.org/wiki/Disabilities)
 - [Open Street Map Features (General)](http://wiki.openstreetmap.org/wiki/Map_Features#Properties)
 - [Wheelchair Routing](http://wiki.openstreetmap.org/wiki/Wheelchair_routing) (Beta of tags to support a routing algorithm for wheelchair disability)
