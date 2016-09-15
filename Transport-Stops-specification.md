@@ -1,0 +1,61 @@
+This page contains stuff related to developing the Transport Stops specification. 
+
+Earl is leading this stream. 
+
+It has 4. steps:
+1. Research specification
+2. Define specification
+3. Publish data
+4. Use data
+
+# 1. Research specification
+
+## Existing standards
+
+## Requirements / User stories
+
+## Data custodians
+- Queensland Government, Transport and Main Roads, TRANSLink
+- Local Councils
+- Queensland Rail
+
+## Existing data
+Sources of information about public transport accessibility in Queensland: 
+
+### Bus Stops
+* Brisbane [data](https://www.data.brisbane.qld.gov.au/data/dataset/brisbane-bus-stops) includes accessibility attributes
+* Logan [data](http://data.logancity.opendata.arcgis.com/datasets/8efb9f4ee7b043b58812edf0491d6436_115)
+* Sunshine Coast bus stop data for bus stops [with shelter](https://data.sunshinecoast.qld.gov.au/Transportation/Bus-Stops-With-Shelter-Sunshine-Coast/ryxk-xmsx) and [without shelter](https://data.sunshinecoast.qld.gov.au/Transportation/Sunshine-Coast-Bus-Stops-No-Shelter-/h88z-5au2). Data includes DDA Compliant attribute (assume DDA is Disability Discrimination Act)
+* TRANSLink data. (TRANSLink installs some bus stops.) 
+
+### Busway Stations 
+* TRANSLink [statement](http://translink.com.au/travel-with-us/accessibility) and [maps](http://translink.com.au/plan-your-journey/maps)
+
+### Ferry Terminals 
+* CityCat [map](http://translink.com.au/sites/default/files/assets/resources/travel-information/network-information/maps/150701-ferry-network-map.pdf) and [data](https://www.data.brisbane.qld.gov.au/data/dataset/ferry-terminals)
+
+### Train Stations
+* Queensland Rail [web page](http://www.queenslandrail.com.au/forcustomers/access/station-access-guide)
+
+### Tram Stations
+* Gold Coast G:link [statement](http://translink.com.au/travel-with-us/accessibility)
+
+### All stops
+*  The [GTFS specification for stops](https://developers.google.com/transit/gtfs/reference/stops-file) allows a `wheelchair boarding attribute` to be encoded. This field is not present in the TransLink [GTFS data](https://data.qld.gov.au/dataset?q=gtfs).
+
+
+# 2. Define specification
+The specification will be:
+- contributed to Open Council Data Standards
+- defined as a data package and json table schema. [Specifications](http://specs.frictionlessdata.io/) on Frictionlessdata.io
+
+# 3. Publish data
+
+# 4. Use data
+Potential data consumers:
+- [Community Information Support Services](http://www.communityinfo.org.au/)
+- Open Street Map
+- Google Maps
+- Apple Maps
+- BrisAccess
+
