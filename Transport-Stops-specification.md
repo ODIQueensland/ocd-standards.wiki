@@ -13,6 +13,7 @@ It has 4. steps:
 
 ## Existing standards
 - _Earl has a list_
+- look for a set of icons to represent accessibility 
 - [GTFS](https://developers.google.com/transit/gtfs/reference/) stops.txt
 - Transport for NSW [GTFS release notes](https://opendata.transport.nsw.gov.au/content/dam/apiportal/transportnsw/docs/TfNSW_GTFS_release_notes.pdf) clarifying their interpretation of some fields.
 - All public transport services, including associated infrastructure and public transport vehicles, are subject to the:
