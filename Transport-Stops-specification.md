@@ -67,14 +67,23 @@ The specification will be:
 
 # 4. Use data
 Potential data consumers:
+## Community Information Support Services
 - [Community Information Support Services](http://www.communityinfo.org.au/)
-- Wheel chair accessibility shown in Google Maps. (Find example implementation)
+
+## Open Street Map
 - [Open Street Map Project Disabilities](http://wiki.openstreetmap.org/wiki/Disabilities)
 - [Open Street Map Features (General)](http://wiki.openstreetmap.org/wiki/Map_Features#Properties)
 - [Wheelchair Routing](http://wiki.openstreetmap.org/wiki/Wheelchair_routing) (Beta of tags to support a routing algorithm for wheelchair disability)
+
+## Wheelmap.org
 - [wheelmap.org](http://wheelmap.org/en/map#/?lat=-27.471058039592176&lon=153.02809238433838&q=Brisbane%2BCity%2BHall&zoom=15) (The current tagged Wheelmap overlay for Open Street Map with the extended tags for wheelchair access and toilets). The routing attributes have not been implemented into an algorithm for this map version. There were betas for some towns in Germany.
+
+## Other Apps
 - [BrisAccess](http://2015.hackerspace.govhack.org/content/brisaccess)
-* [Transport for NSW Accessibility apps](http://www.transportnsw.info/en/travelling-with-us/keep-updated/apps/accessibility.page) including [Metarove](https://metarove.com/) (consider doing a beta test).
+- [Transport for NSW Accessibility apps](http://www.transportnsw.info/en/travelling-with-us/keep-updated/apps/accessibility.page) including [Metarove](https://metarove.com/) (consider doing a beta test).
+
+# Google Maps
+- Wheel chair accessibility shown in Google Maps. (Find example implementation)
 
 ## Apple Maps
 - [limited Global implementations](http://www.apple.com/au/ios/feature-availability/#maps-transit)
