@@ -88,5 +88,12 @@ Potential data consumers:
 ## Apple Maps
 - [limited Global implementations](http://www.apple.com/au/ios/feature-availability/#maps-transit)
 - Station and entrance data shown. Limited accessibility information.
-![Station - map view](https://dl.dropboxusercontent.com/u/67526403/Accessibility/apple-maps-station-mapview.PNG) ![Station entry - map view](https://dl.dropboxusercontent.com/u/67526403/Accessibility/apple-maps-station-entry.PNG)
-![Station services](https://dl.dropboxusercontent.com/u/67526403/Accessibility/apple-maps-services.PNG) ![Attribution](https://dl.dropboxusercontent.com/u/67526403/Accessibility/apple-maps-attribution.PNG)
+
+![Station - map view](https://dl.dropboxusercontent.com/u/67526403/Accessibility/apple-maps-station-mapview.PNG) 
+
+Note icons on Station Entrance 
+![Station entry - map view](https://dl.dropboxusercontent.com/u/67526403/Accessibility/apple-maps-station-entry.PNG)
+
+![Station services](https://dl.dropboxusercontent.com/u/67526403/Accessibility/apple-maps-services.PNG) 
+
+![Attribution](https://dl.dropboxusercontent.com/u/67526403/Accessibility/apple-maps-attribution.PNG)
