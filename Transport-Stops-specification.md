@@ -92,6 +92,7 @@ Potential data consumers:
 ![Station - map view](https://dl.dropboxusercontent.com/u/67526403/Accessibility/apple-maps-station-mapview.PNG) 
 
 Note icons on Station Entrance 
+
 ![Station entry - map view](https://dl.dropboxusercontent.com/u/67526403/Accessibility/apple-maps-station-entry.PNG)
 
 ![Station services](https://dl.dropboxusercontent.com/u/67526403/Accessibility/apple-maps-services.PNG) 
