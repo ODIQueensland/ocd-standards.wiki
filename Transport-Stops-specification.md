@@ -82,6 +82,7 @@ Potential data consumers:
 ## Other Apps
 - [BrisAccess](http://2015.hackerspace.govhack.org/content/brisaccess)
 - [Transport for NSW Accessibility apps](http://www.transportnsw.info/en/travelling-with-us/keep-updated/apps/accessibility.page) including [Metarove](https://metarove.com/) (consider doing a beta test).
+- [Public Transport Victoria Journey Planner](https://www.ptv.vic.gov.au/journey#jpsearch%5Baction%5D=showPlanner) and the [NSW Journey Planner](https://tp.transportnsw.info/nsw/XSLT_TRIP_REQUEST2?language=en)
 - [Access Earth](http://access.earth/index.php)
 
 # Google Maps
