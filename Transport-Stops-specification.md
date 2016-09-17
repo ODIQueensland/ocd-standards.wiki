@@ -63,8 +63,11 @@ The specification will be:
 
 # 3. Publish data
 - Transport stops assets owners will publish their stops data to the standard and using identifiers that make it easy to link to the TMR GTFS data.
-- TMR publishes a [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS).
 - TMR derives the `wheelchair_boarding field` in the [GTFS stops.txt file](https://developers.google.com/transit/gtfs/reference/stops-file) from the Transport Stops data files and published an enhanced GTFS file.
+  - add `wheelchair_boarding field` to the GTFS stops.txt file
+  - default all bus, train and ferry values to `0 (or empty): Indicates that there is no accessibility information for the stop`
+  - default all G:Link tram values to `1: Indicates that at least some vehicles at this stop can be boarded by a rider in a wheelchair`.
+- TMR publishes a [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS).
 
 # 4. Use data
 Potential functions:
