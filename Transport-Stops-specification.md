@@ -67,6 +67,10 @@ The specification will be:
   - add `wheelchair_boarding field` to the GTFS stops.txt file
   - default all bus, train and ferry values to `0 (or empty): Indicates that there is no accessibility information for the stop`
   - default all G:Link tram values to `1: Indicates that at least some vehicles at this stop can be boarded by a rider in a wheelchair`.
+- TMR considers if defaults can be set for `wheelchair_accessible` in [GTFS trips.txt](https://developers.google.com/transit/gtfs/reference/trips-file)
+  - default all bus, train and ferry values to `0 (or empty): Indicates that there is no accessibility information for the trip`.
+  - default all G:Link tram values to `1: Indicates that the vehicle being used on this particular trip can accommodate at least one rider in a wheelchair`.
+  - 
 - TMR publishes a [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS).
 
 # 4. Use data
