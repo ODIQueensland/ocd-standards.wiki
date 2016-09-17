@@ -67,6 +67,10 @@ The specification will be:
 - TMR derives the `wheelchair_boarding field` in the [GTFS stops.txt file](https://developers.google.com/transit/gtfs/reference/stops-file) from the Transport Stops data files and published an enhanced GTFS file.
 
 # 4. Use data
+Potential functions:
+- show stop accessibility
+- journey planning based on accessibility needs.
+
 Potential data consumers:
 ## Community Information Support Services
 - [Community Information Support Services](http://www.communityinfo.org.au/)
