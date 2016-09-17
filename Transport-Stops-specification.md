@@ -70,7 +70,7 @@ The specification will be:
 - TMR considers if defaults can be set for `wheelchair_accessible` in [GTFS trips.txt](https://developers.google.com/transit/gtfs/reference/trips-file)
   - default all bus and ferry values to `0 (or empty): Indicates that there is no accessibility information for the trip`.
   - default all G:Link tram values to `1: Indicates that the vehicle being used on this particular trip can accommodate at least one rider in a wheelchair`.
-  - default all train values to `1` based on this [web page](http://www.queenslandrail.com.au/Customers/Pages/AccessforAll.aspx#access-onboard-our-trains0
+  - default all train values to `1` based on this [web page](http://www.queenslandrail.com.au/Customers/Pages/AccessforAll.aspx#access-onboard-our-trains).
 - TMR publishes a [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS).
 
 # 4. Use data
