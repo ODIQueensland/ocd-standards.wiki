@@ -21,10 +21,12 @@ It has 4. steps:
   - [Disability Standards for Accessible Public Transport 2002](https://www.legislation.gov.au/Details/F2005B01059).
 
 ## Requirements / User stories
-- See [Improving access to rail information for disabled passengers](https://www.scribd.com/document/252705229/Improving-access-to-rail-information-for-disabled-passengers) by the ODI.
+- __As a__ passenger, __I want to__ plan my journey from A to B in the most accessible way for me, so that I arrive on time.
 - __As a__ publisher of GTFS data, __I want__ to derive the `wheelchair_boarding field` in the [GTFS stops.txt file](https://developers.google.com/transit/gtfs/reference/stops-file) from Transport Stops data __so that__ passengers planning their journey can know if a stop is wheelchair accessible. 
 - __As an__ asset owner, __I want to__ demonstrate my compliance with the law __so that__ my performance is transparent and I can be held accountable. 
 - __As a__ ..., __I want to__ ... __so that__ ... 
+
+- See [Improving access to rail information for disabled passengers](https://www.scribd.com/document/252705229/Improving-access-to-rail-information-for-disabled-passengers) by the ODI.
 
 ## Data custodians
 - Queensland Government, Transport and Main Roads, TRANSLink
