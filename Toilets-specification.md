@@ -4,12 +4,12 @@ Tracey is leading this stream.
 
 It has 4. steps: 
 
-1. [Research specification](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#1-research-specification)
+1. [Research standards](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#1-research-specification)
 2. [Define specification](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#2-define-specification)
 3. [Publish data](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#3-publish-data)
 4. [Use data](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#4-use-data)
 
-# 1. Research specification
+# 1. Research standards
 
 ## Existing standards
 - [Open Council Standards](http://standards.opencouncildata.org/#/toilets)
