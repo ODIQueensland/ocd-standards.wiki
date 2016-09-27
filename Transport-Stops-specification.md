@@ -22,7 +22,7 @@ It has 4. steps:
 
 ## Requirements / User stories
 - __As a__ passenger, __I want to__ plan my journey from A to B in the most accessible way for me, __so that__ I arrive on time.
-- __As a__ publisher of GTFS data, __I want__ to derive the `wheelchair_boarding field` in the [GTFS stops.txt file](https://developers.google.com/transit/gtfs/reference/stops-file) from Transport Stops data __so that__ passengers planning their journey can know if a stop is wheelchair accessible. 
+- __As a__ publisher of GTFS data, __I want__ to derive the `wheelchair_boarding field` in the [GTFS stops.txt file](https://developers.google.com/transit/gtfs/reference/stops-file) from Transport Stops data __so that__ passengers planning their journey can know if a stop is [wheelchair accessible and the vehicle can be boarded](https://groups.google.com/d/msg/gtfs-changes/xyPh5stQ8o4/ATa1nQZLcb8J). 
 - __As an__ asset owner, __I want to__ demonstrate my compliance with the law __so that__ my performance is transparent and I can be held accountable. 
 - __As a__ ..., __I want to__ ... __so that__ ... 
 
