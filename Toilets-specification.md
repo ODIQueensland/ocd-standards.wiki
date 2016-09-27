@@ -13,6 +13,7 @@ It has 4. steps:
 
 ## Existing standards
 - [Open Council Standards](http://standards.opencouncildata.org/#/toilets)
+- [a schema for public toilet data in the UK](http://schemas.opendata.esd.org.uk/PublicToilets) and the [schema](http://schemas.opendata.esd.org.uk/publictoilets/PublicToilets.json?v=1.0.0.3)
 - BCC [Analysis of Toilet Standards](https://drive.google.com/open?id=0B6_FgKh0OhjbMFRiN1JadVFTLUE)
 
 ## Requirements / User stories
