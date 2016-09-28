@@ -16,9 +16,11 @@ It has 4. steps:
 - look for a set of icons to represent accessibility 
 - [GTFS](https://developers.google.com/transit/gtfs/reference/) stops.txt
 - Transport for NSW [GTFS release notes](https://opendata.transport.nsw.gov.au/content/dam/apiportal/transportnsw/docs/TfNSW_GTFS_release_notes.pdf) clarifying their interpretation of some fields.
+- See [How does Wheelmap.org work?](http://news.wheelmap.org/en/faq/) on the Wheelmap.org FAQ.
 - All public transport services, including associated infrastructure and public transport vehicles, are subject to the:
   - [Disability (Access to Premises – Buildings) Standards 2010 (Cwlth)](https://www.comlaw.gov.au/Details/F2011C00214) 
   - [Disability Standards for Accessible Public Transport 2002](https://www.legislation.gov.au/Details/F2005B01059).
+
 
 ## Requirements / User stories
 - __As a__ passenger, __I want to__ plan my journey from A to B in the most accessible way for me, __so that__ I arrive on time.
