@@ -19,7 +19,7 @@ It has 4. steps:
 - See [How does Wheelmap.org work?](http://news.wheelmap.org/en/faq/) on the Wheelmap.org FAQ.
 - All public transport services, including associated infrastructure and public transport vehicles, are subject to the:
   - [Disability (Access to Premises – Buildings) Standards 2010 (Cwlth)](https://www.comlaw.gov.au/Details/F2011C00214) 
-  - [Disability Standards for Accessible Public Transport 2002](https://www.legislation.gov.au/Details/F2005B01059).
+  - [Disability Standards for Accessible Public Transport 2002](https://www.legislation.gov.au/Details/F2011C00213).
 
 
 ## Requirements / User stories
