@@ -53,8 +53,9 @@ The specification is being drafted and commented on in this [Google Sheet](https
 # 4. Use data
 ## Potential data consumers:
 - [Community Information Support Services](http://www.communityinfo.org.au/)
-- [Open Street Map Project Disabilities](http://wiki.openstreetmap.org/wiki/Disabilities)
+- [Open Street Map Project Disabilities](http://wiki.openstreetmap.org/wiki/Disabilities). Create mapping from this specification to support bulk import to OSM.
 - [Open Street Map Features (General)](http://wiki.openstreetmap.org/wiki/Map_Features#Properties)
+- [Wheelmap.org](https://wheelmap.org/).  Create mapping from this specification to support bulk import to Wheelman.org.
 
 ## Potential uses
 - show toilets on a map
