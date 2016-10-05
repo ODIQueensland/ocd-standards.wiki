@@ -17,6 +17,10 @@ It has 4. steps:
 - BCC Analysis of Toilet Standards [version 1](https://drive.google.com/open?id=0B6_FgKh0OhjbMFRiN1JadVFTLUE) and [version 2](https://drive.google.com/open?id=0B6_FgKh0OhjbN05lNy1NWFFqenM).
 
 ## Requirements / User stories
+- __As a__ person in a wheelchair, __I want to__ ..., __so that__ ... .
+- __As a__ publisher of Toilet data, __I want__ to contribute my data to other popular apps (e.g. [Open Street Map](https://www.openstreetmap.org/node/1546628274#map=18/-27.46306/153.01953&layers=C), [the National Public Toilet Map](https://toiletmap.gov.au/)) __so that__ I increase the options for people to easily find and assess toilet facilities. 
+- __As an__ asset owner, __I want to__ demonstrate my compliance with the law __so that__ my performance is transparent and I can be held accountable. 
+
 
 ## Data custodians
 - Queensland Government, Transport and Main Roads, TRANSLink
