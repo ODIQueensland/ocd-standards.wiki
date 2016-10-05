@@ -31,6 +31,13 @@ It has 4. steps:
 Sources of information about toilets in Queensland: 
 - [Data tagged toilets on data.gov.au](http://data.gov.au/dataset?sort=extras_harvest_portal+asc%2C+score+desc&q=&tags=toilets)
 - [Changing places](http://changingplaces.org.au/wp-content/uploads/2014/08/Changing-places-toilet-listing-180416.pdf)
+- [Transport and Main Roads](https://data.qld.gov.au/dataset/roadside-amenities-queensland) 
+- [Gold Coast](http://data.gov.au/dataset/public-toilets)
+- [Sunshine Coast](https://data.sunshinecoast.qld.gov.au/browse?q=toilet&sortBy=relevance&utf8=✓)
+- [Brisbane City](https://www.data.brisbane.qld.gov.au/data/dataset?q=toilet)
+- [Logan City](http://data.logancity.opendata.arcgis.com/datasets?q=toilet&sort_by=relevance)
+- [Moreton Bay](http://data.moretonbay.qld.gov.au/datasets?q=toilet&sort_by=relevance)
+
 
 # 2. Define specification
 The specification will be:
@@ -52,4 +59,3 @@ The specification is being drafted and commented on in this [Google Sheet](https
 - find my nearest open toilet that fits my needs
 - rate the data
 - crowd-source the data
-
