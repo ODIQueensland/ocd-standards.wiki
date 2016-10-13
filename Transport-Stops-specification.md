@@ -12,8 +12,10 @@ It has 4. steps:
 # 1. Research standards
 
 ## Existing standards
-- _Earl has a list_
-- look for a set of icons to represent accessibility 
+- The UK Department of Transport (DtF) has produced a range of standards on this topic, based around the [National Public Transport Access Nodes](https://www.gov.uk/government/publications/national-public-transport-access-node-schema) (NaPTAN) database. The database contains detailed data element designs for site accessibility (e.g. ferry terminal, and train or bus station) and stop (bus stop, ferry pier or train platform) accessibility data. DtF also provide an XML Schema design (v2.5) to provide data to NaPTAN, as well as the [TransXChange](https://www.gov.uk/government/collections/transxchange) standard for exchanging bus schedules and related data. TransXChange includes the design for the accessibility data elements. 
+- Transport for [NSW API Gateway](https://opendata.transport.nsw.gov.au/site/en_us/documentation.html) seems to use TransXChange v2.4, and therefore it is unlikely it contains detailed accessibility data beyond a wheelchair accessibility indicator
+- Public Transport Victoria seem to have defined [Stop Facilities accessibility data](https://www.ptv.vic.gov.au/about-ptv/ptv-data-and-reports/digital-products/ptv-timetable-api/ptv-timetable-api-reference/stop-facilities/) in their [PTV Timetable API](https://www.data.vic.gov.au/data/dataset/ptv-timetable-api) which is stating the level of compliance to the DDA.
+- European Committee for Standardisation (CEN) – CEN/TR 16427:2013 [Traveller Information for Visually Impaired People](https://standards.cen.eu/dyn/www/f?p=204:110:0::::FSP_PROJECT,FSP_ORG_ID:36788,6259&cs=1434BFFC1158A07DD47494001059C99D9)  
 - [GTFS](https://developers.google.com/transit/gtfs/reference/) stops.txt
 - Transport for NSW [GTFS release notes](https://opendata.transport.nsw.gov.au/content/dam/apiportal/transportnsw/docs/TfNSW_GTFS_release_notes.pdf) clarifying their interpretation of some fields.
 - See [How does Wheelmap.org work?](http://news.wheelmap.org/en/faq/) on the Wheelmap.org FAQ.
