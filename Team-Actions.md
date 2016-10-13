@@ -9,7 +9,7 @@
 - [Here's how](https://github.com/ODIQueensland/ocd-standards/wiki)
 
 ## Meeting 3 (13 Oct 2016)
-- Stephen to update Wiki (done)
+- ~~Stephen to update Wiki~~ (done)
 - Earl to schedule next meeting (done)
 - Earl to lead [research into existing transport stops standards](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#1-research-specification)
   - Data custodians of this data to provide [examples of the existing data](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#existing-data). 
