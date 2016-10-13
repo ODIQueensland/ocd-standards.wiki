@@ -8,7 +8,7 @@
 - Proposal on [work areas and approach](https://drive.google.com/open?id=0B6_FgKh0OhjbS0xPVXk1eFdnSlk)
 - [Here's how](https://github.com/ODIQueensland/ocd-standards/wiki)
 
-## Actions for Meeting 3 (13 Oct 2016)
+## Meeting 3 (13 Oct 2016)
 - Stephen to update Wiki (done)
 - Earl to schedule next meeting (done)
 - Earl to lead [research into existing transport stops standards](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#1-research-specification)
@@ -20,3 +20,5 @@
 - Brentyn and Derek to talk with Steve Bennett re: working together.
 - **Bonus Action** [Write schemas for other Open Council Data Standards](https://github.com/OpenCouncilData/ocd-standards/issues/7) and collaborate on how this may be integrated into the OCD Standards.
 
+## Actions for Meeting 4 (31 Oct 2016)
+- coming soon...
