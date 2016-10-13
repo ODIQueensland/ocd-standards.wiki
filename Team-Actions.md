@@ -24,6 +24,7 @@
 - Any items not struck out above.
 - ~~Earl to arrange next meeting.~~ 
 - Everyone to review the [toilet specification](https://docs.google.com/spreadsheets/d/1TB4e6D-CJhfcFY5tt9iOnxf_MuGt4sbF_E9AMoLInjI/edit?usp=sharing), comment and suggest groupings.
+- Stephen to create [json schema for toilet specification](https://github.com/ODIQueensland/toilets) 
 - Grouping will evolve into schema snippets that can be combined to describe things. E.g. A library has a:
   - place
   - opening times
