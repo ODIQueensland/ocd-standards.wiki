@@ -1,4 +1,4 @@
-We're endeavouring to extend existing standards to better support accessibility to community venues and the public transport network. We're dropping our notes and thoughts in this Wiki.
+We're endeavouring to adopt or extend existing data standards to better support accessibility to community venues and the public transport network. We're dropping our notes and thoughts in this Wiki.
 
 We're doing this project in a number of phases. 
 - Phase 1 tackles accessibility of 
