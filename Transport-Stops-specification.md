@@ -27,7 +27,7 @@ It has 4. steps:
 ## Requirements / User stories
 - [Commonwealth Games – Gold Coast 2018 Transport Strategic Plan](https://www.gc2018.com/sites/default/files/Transport-Strategic-Plan-221215.pdf); 3.3 Games Route Network – “GOLDOC is obliged to provide ‘safe, secure, reliable and accessible transport’ for the Games Family”
 - [Queensland Rail Accessibility Action Plan](https://www.queenslandrail.com.au/Customers/Documents/QueenslandRail_AccessibilityActionPlan2014_FINAL.pdf)
-- (Disability Action Plan — Improving Access to 2017](https://translink.com.au/sites/default/files/assets/resources/travel-information/Disability-Action-Plan-2017.pdf)
+- [Disability Action Plan — Improving Access to 2017](https://translink.com.au/sites/default/files/assets/resources/travel-information/Disability-Action-Plan-2017.pdf)
 - __As a__ passenger, __I want to__ plan my journey from A to B in the most accessible way for me, __so that__ I arrive on time.
 - __As a__ publisher of GTFS data, __I want__ to derive the `wheelchair_boarding field` in the [GTFS stops.txt file](https://developers.google.com/transit/gtfs/reference/stops-file) from Transport Stops data __so that__ passengers planning their journey can know if a stop is [wheelchair accessible and the vehicle can be boarded](https://groups.google.com/d/msg/gtfs-changes/xyPh5stQ8o4/ATa1nQZLcb8J). 
 - __As a__ publisher of Transport Stops data, __I want__ to contribute my data to other popular apps (e.g. [Wheelmap](http://wheelmap.org/en/map#/?lat=-27.471058039592176&lon=153.02809238433838&q=Brisbane%2BCity%2BHall&zoom=15)) __so that__ I increase the options for passengers to plan their journey based on wheelchair accessibility. 
