@@ -11,7 +11,7 @@
 ## Meeting 3 (13 Oct 2016)
 - ~~Stephen to update Wiki~~ 
 - ~~Earl to schedule next meeting~~
-- Earl to lead [research into existing transport stops standards](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#1-research-specification)
+- ~~Earl to lead [research into existing transport stops standards](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#1-research-specification)~~
   - Data custodians of this data to provide [examples of the existing data](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#existing-data). 
 - ~~Tracey to continue to lead [research into existing toilet stops standards](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#1-research-specification) and start to [define a draft specification](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#2-define-specification)~~ 
   - Data custodians of this data to provide [examples of the existing data](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#existing-data). 
