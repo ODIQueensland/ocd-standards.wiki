@@ -9,15 +9,15 @@
 - [Here's how](https://github.com/ODIQueensland/ocd-standards/wiki)
 
 ## Meeting 3 (13 Oct 2016)
-- ~~Stephen to update Wiki~~ (done)
-- Earl to schedule next meeting (done)
+- ~~Stephen to update Wiki~~ 
+- ~~Earl to schedule next meeting~~
 - Earl to lead [research into existing transport stops standards](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#1-research-specification)
   - Data custodians of this data to provide [examples of the existing data](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#existing-data). 
-- Tracey to continue to lead [research into existing toilet stops standards](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#1-research-specification) and start to [define a draft specification](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#2-define-specification) (done)
+- ~~Tracey to continue to lead [research into existing toilet stops standards](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#1-research-specification) and start to [define a draft specification](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#2-define-specification)~~ 
   - Data custodians of this data to provide [examples of the existing data](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#existing-data). 
 - Jason and Stephen to continue to define [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS).
 - Andrew to enhance information on geographic data in consultation with Open Council Standards. (see new pages in this wiki)
-- Brentyn and Derek to talk with Steve Bennett re: working together. (done)
+- ~~Brentyn and Derek to talk with Steve Bennett re: working together.~~ 
 - **Bonus Action** [Write schemas for other Open Council Data Standards](https://github.com/OpenCouncilData/ocd-standards/issues/7) and collaborate on how this may be integrated into the OCD Standards.
 
 ## Actions for Meeting 4 (week starting 31 Oct 2016)
@@ -29,4 +29,3 @@
   - facilities
 - Stephen, Jason to brief Travis on [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS)
 - Derek to arrange meeting with Travis and Stephen on Stops data.
-
