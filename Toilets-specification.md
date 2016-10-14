@@ -50,7 +50,7 @@ The specification is being drafted and commented on in this [Google Sheet](https
 
 # 3. Publish data
 - publish some test data
-- publish metadata i.e. a [json schema for toilet specification](https://github.com/ODIQueensland/toilets)
+- publish metadata i.e. a [json schema for the toilet specification](https://github.com/ODIQueensland/toilets)
 
 # 4. Use data
 ## Potential data consumers:
