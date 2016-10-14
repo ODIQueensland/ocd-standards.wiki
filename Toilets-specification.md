@@ -49,6 +49,8 @@ The specification will be:
 The specification is being drafted and commented on in this [Google Sheet](https://docs.google.com/spreadsheets/d/1TB4e6D-CJhfcFY5tt9iOnxf_MuGt4sbF_E9AMoLInjI/edit?usp=sharing).
 
 # 3. Publish data
+- publish some test data
+- publish metadata i.e. a [json schema for toilet specification](https://github.com/ODIQueensland/toilets)
 
 # 4. Use data
 ## Potential data consumers:
