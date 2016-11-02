@@ -48,12 +48,12 @@
 - Consider separate `adult_change_facility` (Yes | No) and `changing_place` (Blue | Green)
   - Break out lower level details (hoist, table, etc.)
 - Explain what left means on `transfer-side` (facing or sitting on toilet)
-- Renato suggested that opening hours needs to be more flexible. Team to review how [Good Relations](http://www.heppnetz.de/ontologies/goodrelations/v1.html#OpeningHoursSpecification) do it.
+
 
 ### Actions
 - Any actions not struck out above (especially providing sample data).
 - Stephen G and Earl to update toilet spreadsheet to reflect review.
-- Earl to arrange next meeting
+- Renato suggested that opening hours needs to be more flexible. Team to review how [Good Relations](http://www.heppnetz.de/ontologies/goodrelations/v1.html#OpeningHoursSpecification) do it.
 - Stephen G. to create email group / [discussion forum](https://ask.theodi.org.au/c/open-data-standards). Invitations will be sent soon.
 - Derek to provide conceptual model from interns. Andrew to review this for potential to start defining schema snippets
 - Steve B. to discuss common reference data (e.g. roads, parks, property boundaries, venues)
@@ -61,6 +61,7 @@
 - All comment on Andrew's pages ([here](https://github.com/ODIQueensland/ocd-standards/wiki/Understanding-point-data) and [here](https://github.com/ODIQueensland/ocd-standards/wiki/Open-Data-Principles))
  - Andrew to get GitHub pages work by doing a Push to trigger the build.
 - ~~add link to~~ PAS standard http://www.bsigroup.com/en-GB/smart-cities/ 
+- Earl to arrange next meeting
 
  
 ## Presentation at cross-government open data meetup (23 Nov 2016)
