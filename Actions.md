@@ -40,7 +40,7 @@
 - Stephen G. to create email group / [discussion](https://ask.theodi.org.au/c/open-data-standards). Invitations will be sent soon
 - Steve B. to discuss common reference data (e.g. roads, parks, property boundaries, venues)
   - many things hang off this reference data - let's agree these as a start to defining schema snippets
-- comment on Andrew's pages ([here](https://github.com/ODIQueensland/ocd-standards/wiki/Understanding-point-data)and [here](https://github.com/ODIQueensland/ocd-standards/wiki/Open-Data-Principles))
+- comment on Andrew's pages ([here](https://github.com/ODIQueensland/ocd-standards/wiki/Understanding-point-data) and [here](https://github.com/ODIQueensland/ocd-standards/wiki/Open-Data-Principles))
 - ~~add link to~~ PAS standard http://www.bsigroup.com/en-GB/smart-cities/ 
 
 ### Toilet specification
@@ -55,7 +55,7 @@
 - Consider separate adult_change_facility (Yes | No) and changing_place (Blue | Green)
   - Break out lower level details (hoist, table, etc.)
 - Explain what left means on Transfer side (facing or sitting on toilet)
-- Renato suggested that opening hours needs to be more flexible. Review how [Good Relations](http://www.heppnetz.de/ontologies/goodrelations/v1.html#OpeningHoursSpecification) do it.
+- Renato suggested that opening hours needs to be more flexible. Team to review how [Good Relations](http://www.heppnetz.de/ontologies/goodrelations/v1.html#OpeningHoursSpecification) do it.
  
 
 
