@@ -5,7 +5,7 @@ We're endeavouring to adopt or extend existing data standards to better support 
 We're doing this project in a number of phases. 
 - Phase 1 tackles accessibility of 
   - [Public transport stops](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification) (bus, ferry, rail, tram)     
-  - [toilets](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification)
+  - [Toilets](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification)
 - Phase 2 tackles 
   - Parking (disabled on and off-street), 
   - Public Amenities / Civic Venues (Libraries, community centres, venues for hire) 
