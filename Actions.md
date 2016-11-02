@@ -35,12 +35,13 @@
 ## Actions for Meeting 5 (tba)
 - Any action items not struck out above.
 - Earl to arrange next meeting
-- Derek to provide conceptual model from interns
 - All to provide sample toilet data
 - Stephen G. to create email group / [discussion forum](https://ask.theodi.org.au/c/open-data-standards). Invitations will be sent soon.
+- Derek to provide conceptual model from interns. Andrew to review this for potential to start defining schema snippets
 - Steve B. to discuss common reference data (e.g. roads, parks, property boundaries, venues)
   - many things hang off this reference data - let's agree these as a start to defining schema snippets
-- comment on Andrew's pages ([here](https://github.com/ODIQueensland/ocd-standards/wiki/Understanding-point-data) and [here](https://github.com/ODIQueensland/ocd-standards/wiki/Open-Data-Principles))
+- All comment on Andrew's pages ([here](https://github.com/ODIQueensland/ocd-standards/wiki/Understanding-point-data) and [here](https://github.com/ODIQueensland/ocd-standards/wiki/Open-Data-Principles))
+ - Andrew to get GitHub pages work by doing a Push to trigger the build.
 - ~~add link to~~ PAS standard http://www.bsigroup.com/en-GB/smart-cities/ 
 
 ### Toilet specification
