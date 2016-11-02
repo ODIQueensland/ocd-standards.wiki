@@ -35,11 +35,21 @@
 
 ## Actions for Meeting 5 (tba)
 - Earl to arrange next meeting
+- All to provide 
 - create email group 
 - discuss common reference data (e.g. roads, parks, property boundaries, venues)
   - many things hang off this reference data - let's agree these as a start to defining schema snippets
 - comment on Andrew's pages
 - add link to PAS standard
-- 10 character limit will be maintained as a short name but longer field names are allowed.
+
+### Toilet specification
+- Agreed the 10 character limit will be maintained as a short name but longer field names are allowed.
 - Agreed we'll default to CSV and GeoJSON as open file formats.
+- Agreed not to bound lat and lon values to Australia.
+- Agreed to leave name as is. 
+- Agreed to use Boolean for Yes | No 
+- Agreed to include count of toilets (capacity) as an optional field
+- Consider Lighting as an attribute (and potential reusable schema snippet)
+- 
+
  
