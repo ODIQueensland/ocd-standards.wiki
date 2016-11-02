@@ -33,5 +33,13 @@
 - ~~Derek to arrange meeting with Travis and Stephen on Stops data. (scheduled 3 Nov 2016)~~
 - ~~**Bonus Action**: Stephen to create [json schema for toilet specification](https://github.com/ODIQueensland/toilets)~~
 
-## Meeting 5 (tba)
+## Actions for Meeting 5 (tba)
+- Earl to arrange next meeting
+- create email group 
+- discuss common reference data (e.g. roads, parks, property boundaries, venues)
+  - many things hang off this reference data - let's agree these as a start to defining schema snippets
+- comment on Andrew's pages
+- add link to PAS standard
+- 10 character limit will be maintained as a short name but longer field names are allowed.
+- Agreed we'll default to CSV and GeoJSON as open file formats.
  
