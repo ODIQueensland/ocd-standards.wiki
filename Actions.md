@@ -8,7 +8,7 @@
 - Proposal on [work areas and approach](https://drive.google.com/open?id=0B6_FgKh0OhjbS0xPVXk1eFdnSlk)
 - [Here's how](https://github.com/ODIQueensland/ocd-standards/wiki)
 
-## Meeting 3 (13 Oct 2016)
+### Actions
 - ~~Stephen to update Wiki~~ 
 - ~~Earl to schedule next meeting~~
 - ~~Earl to lead [research into existing transport stops standards](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#1-research-specification)~~
@@ -20,30 +20,23 @@
 - ~~Brentyn and Derek to talk with Steve Bennett re: working together.~~ 
 - ~~Bonus Action [Write schemas for other Open Council Data Standards](https://github.com/OpenCouncilData/ocd-standards/issues/7) and collaborate on how this may be integrated into the OCD Standards. Deferred given move to "schema snippets"~~
 
-## Meeting 4 (2 Nov 2016)
-- ~~Earl to arrange next meeting.~~ 
-- ~~Earl to share colour coded data model template.~~
-- ~~Everyone to review the [toilet specification](https://docs.google.com/spreadsheets/d/1TB4e6D-CJhfcFY5tt9iOnxf_MuGt4sbF_E9AMoLInjI/edit?usp=sharing), comment and suggest groupings.~~
+
+## Meeting 3 (13 Oct 2016)
 - Grouping will evolve into schema snippets that can be combined to describe things. E.g. A library has a:
   - place
   - opening times
   - facilities.
+
+### Actions
+- ~~Earl to arrange next meeting.~~ 
+- ~~Earl to share colour coded data model template.~~
+- ~~Everyone to review the [toilet specification](https://docs.google.com/spreadsheets/d/1TB4e6D-CJhfcFY5tt9iOnxf_MuGt4sbF_E9AMoLInjI/edit?usp=sharing), comment and suggest groupings.~~
 - ~~Stephen, Jason to brief Travis on [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS). (27 Oct 2016)~~
 - ~~Derek to arrange meeting with Travis and Stephen on Stops data. (scheduled 3 Nov 2016)~~
 - ~~**Bonus Action**: Stephen to create [json schema for toilet specification](https://github.com/ODIQueensland/toilets)~~
 
-## Actions for Meeting 5 (tba)
-- Any action items not struck out above (especially providing sample data).
-- Earl to arrange next meeting
-- Stephen G. to create email group / [discussion forum](https://ask.theodi.org.au/c/open-data-standards). Invitations will be sent soon.
-- Derek to provide conceptual model from interns. Andrew to review this for potential to start defining schema snippets
-- Steve B. to discuss common reference data (e.g. roads, parks, property boundaries, venues)
-  - many things hang off this reference data - let's agree these as a start to defining schema snippets
-- All comment on Andrew's pages ([here](https://github.com/ODIQueensland/ocd-standards/wiki/Understanding-point-data) and [here](https://github.com/ODIQueensland/ocd-standards/wiki/Open-Data-Principles))
- - Andrew to get GitHub pages work by doing a Push to trigger the build.
-- ~~add link to~~ PAS standard http://www.bsigroup.com/en-GB/smart-cities/ 
-
-### Toilet specification
+## Meeting 4 (2 Nov 2016)
+### Toilet specification review
 - See spreadsheet comments for more detail.
 - Agreed the 10 character limit will be maintained as a short name but longer field names are allowed.
 - Agreed we'll default to CSV and GeoJSON as open file formats.
@@ -56,12 +49,25 @@
   - Break out lower level details (hoist, table, etc.)
 - Explain what left means on `transfer-side` (facing or sitting on toilet)
 - Renato suggested that opening hours needs to be more flexible. Team to review how [Good Relations](http://www.heppnetz.de/ontologies/goodrelations/v1.html#OpeningHoursSpecification) do it.
-- Stephen G and Earl to update spreadsheet.
- 
-### Presentation at cross-government open data meetup
-- Earl will present this work at next meetup
-- 9:30-10:30 Brisbane time, 23 Nov 2016 at ABS Offices in your capital city.
 
+### Actions
+- Any actions not struck out above (especially providing sample data).
+- Stephen G and Earl to update toilet spreadsheet to reflect review.
+- Earl to arrange next meeting
+- Stephen G. to create email group / [discussion forum](https://ask.theodi.org.au/c/open-data-standards). Invitations will be sent soon.
+- Derek to provide conceptual model from interns. Andrew to review this for potential to start defining schema snippets
+- Steve B. to discuss common reference data (e.g. roads, parks, property boundaries, venues)
+  - many things hang off this reference data - let's agree these as a start to defining schema snippets
+- All comment on Andrew's pages ([here](https://github.com/ODIQueensland/ocd-standards/wiki/Understanding-point-data) and [here](https://github.com/ODIQueensland/ocd-standards/wiki/Open-Data-Principles))
+ - Andrew to get GitHub pages work by doing a Push to trigger the build.
+- ~~add link to~~ PAS standard http://www.bsigroup.com/en-GB/smart-cities/ 
+
+ 
+## Presentation at cross-government open data meetup (23 Nov 2016)
+- Earl will present this work at the next meetup
+- 9:30-10:30 Brisbane time at ABS Office.
+
+## Meeting 5 (tba)
 
 
  
