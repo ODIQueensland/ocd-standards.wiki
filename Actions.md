@@ -33,7 +33,7 @@
 - ~~**Bonus Action**: Stephen to create [json schema for toilet specification](https://github.com/ODIQueensland/toilets)~~
 
 ## Actions for Meeting 5 (tba)
-- Any items not struck out above.
+- Any action items not struck out above.
 - Earl to arrange next meeting
 - Derek to provide conceptual model from interns
 - All to provide sample toilet data
