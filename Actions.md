@@ -57,6 +57,7 @@
   - Break out lower level details (hoist, table, etc.)
 - Explain what left means on `transfer-side` (facing or sitting on toilet)
 - Renato suggested that opening hours needs to be more flexible. Team to review how [Good Relations](http://www.heppnetz.de/ontologies/goodrelations/v1.html#OpeningHoursSpecification) do it.
+- Stephen G and Earl to update spreadsheet.
  
 ### Presentation at cross-government open data meetup
 - Earl will present this work at next meetup
