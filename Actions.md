@@ -20,7 +20,7 @@
 - ~~Brentyn and Derek to talk with Steve Bennett re: working together.~~ 
 - **Bonus Action** [Write schemas for other Open Council Data Standards](https://github.com/OpenCouncilData/ocd-standards/issues/7) and collaborate on how this may be integrated into the OCD Standards.
 
-## Actions for Meeting 4 (Wednesday, 2nd November 2016)
+## Meeting 4 (Wednesday, 2nd November 2016)
 - Any items not struck out above.
 - ~~Earl to arrange next meeting.~~ 
 - ~~Earl to share colour coded data model template.~~
