@@ -12,9 +12,9 @@
 - ~~Stephen to update Wiki~~ 
 - ~~Earl to schedule next meeting~~
 - ~~Earl to lead [research into existing transport stops standards](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#1-research-specification)~~
-  - Data custodians of this data to provide [examples of the existing stops data](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#existing-data). 
+  - **Data custodians of this data to provide [examples of the existing stops data](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#existing-data). **
 - ~~Tracey to continue to lead [research into existing toilet stops standards](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#1-research-specification) and start to [define a draft specification](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#2-define-specification)~~ 
-  - Data custodians of this data to provide [examples of the existing toilet data](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#existing-data). 
+  - **Data custodians of this data to provide [examples of the existing toilet data](https://github.com/ODIQueensland/ocd-standards/wiki/Toilets-specification#existing-data). **
 - Jason and Stephen to continue to define [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS).
 - ~~Andrew to enhance information on geographic data in consultation with Open Council Standards. (see [new page](https://github.com/ODIQueensland/ocd-standards/wiki/Understanding-point-data) in this wiki)~~
 - ~~Brentyn and Derek to talk with Steve Bennett re: working together.~~ 
