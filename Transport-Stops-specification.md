@@ -71,6 +71,7 @@ The specification will be:
   - contributed to [Open Council Standards](http://standards.opencouncildata.org/) to encourage use across all Australian Local Councils
   - defined as a [data package](http://specs.frictionlessdata.io/data-packages/) and [json table schema](http://specs.frictionlessdata.io/json-table-schema/).
 
+The specification is being drafted and commented on in this [Google Sheet](https://docs.google.com/spreadsheets/d/13xrgcB-ZF36xGr80lgdjadB8CZrBUnrGF2SsOv-yWPs/edit?usp=sharing).
 
 # 3. Publish data
 - Transport stops assets owners will publish their stops data to the standard and using identifiers that make it easy to link to the TMR GTFS data.
