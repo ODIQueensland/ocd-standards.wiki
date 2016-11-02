@@ -51,7 +51,7 @@
 - Agreed we'll default to CSV and GeoJSON as open file formats.
 - Agreed not to bound `lat` and `lon` values to Australia. (fixed in sheet)
 - Agreed to leave `name` as is. (fixed in sheet)
-- Agreed to use [`Boolean`](http://specs.frictionlessdata.io/json-table-schema/#boolean) instead of `string` (Yes | No). Note Boolean allow a variety of valus to represent `true` and `false`. (fixed in sheet)
+- Agreed to use [`Boolean`](http://specs.frictionlessdata.io/json-table-schema/#boolean) instead of `string` (Yes | No). Note Boolean allow a variety of values to represent `true` and `false`. (fixed in sheet)
 - Agreed to include count of toilets (capacity) as an optional field. (fixed in sheet)
 - Consider `Lighting` as an attribute (and potential reusable schema snippet). (added in sheet)
 - Consider separate `adult_change_facility` (Yes | No) and `changing_place` (Blue | Green)
