@@ -55,6 +55,9 @@
 - Consider separate adult_change_facility (Yes | No) and changing_place (Blue | Green)
   - Break out lower level details (hoist, table, etc.)
 - Explain what left means on Transfer side (facing or sitting on toilet)
+- Renato suggested that opening hours needs to be more flexible. Review how [Good Relations](http://www.heppnetz.de/ontologies/goodrelations/v1.html#OpeningHoursSpecification) do it.
+ 
+
 
 ### Presentation at cross-government open data meetup
 - Earl will present this work at next meetup
