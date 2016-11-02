@@ -35,7 +35,8 @@
 
 ## Actions for Meeting 5 (tba)
 - Earl to arrange next meeting
-- All to provide 
+- Derek to provide conceptual model from interns
+- All to provide sample toilet data
 - create email group 
 - discuss common reference data (e.g. roads, parks, property boundaries, venues)
   - many things hang off this reference data - let's agree these as a start to defining schema snippets
@@ -54,6 +55,9 @@
 - Consider separate adult_change_facility (Yes | No) and changing_place (Blue | Green)
   - Break out lower level details (hoist, table, etc.)
 - Explain what left means on Transfer side (facing or sitting on toilet)
+
+### Presentation at open data meetup
+- 9:30-10:30 23 Nov 2016 
 
 
 
