@@ -21,7 +21,6 @@
 - **Bonus Action** [Write schemas for other Open Council Data Standards](https://github.com/OpenCouncilData/ocd-standards/issues/7) and collaborate on how this may be integrated into the OCD Standards.
 
 ## Meeting 4 (2 Nov 2016)
-- Any items not struck out above.
 - ~~Earl to arrange next meeting.~~ 
 - ~~Earl to share colour coded data model template.~~
 - ~~Everyone to review the [toilet specification](https://docs.google.com/spreadsheets/d/1TB4e6D-CJhfcFY5tt9iOnxf_MuGt4sbF_E9AMoLInjI/edit?usp=sharing), comment and suggest groupings.~~
@@ -34,17 +33,18 @@
 - ~~**Bonus Action**: Stephen to create [json schema for toilet specification](https://github.com/ODIQueensland/toilets)~~
 
 ## Actions for Meeting 5 (tba)
+- Any items not struck out above.
 - Earl to arrange next meeting
 - Derek to provide conceptual model from interns
 - All to provide sample toilet data
-- ~~Stephen to create email group / [discussion](https://ask.theodi.org.au/c/open-data-standards)~~ Invitations will be sent soon
-- discuss common reference data (e.g. roads, parks, property boundaries, venues)
+- Stephen G. to create email group / [discussion](https://ask.theodi.org.au/c/open-data-standards). Invitations will be sent soon
+- Steve B. to discuss common reference data (e.g. roads, parks, property boundaries, venues)
   - many things hang off this reference data - let's agree these as a start to defining schema snippets
-- comment on Andrew's pages
-- add link to PAS standard
+- comment on Andrew's pages (here and here)
+- ~~add link to~~ PAS standard http://www.bsigroup.com/en-GB/smart-cities/ 
 
 ### Toilet specification
-- See spreadsheet comment for more detail.
+- See spreadsheet comments for more detail.
 - Agreed the 10 character limit will be maintained as a short name but longer field names are allowed.
 - Agreed we'll default to CSV and GeoJSON as open file formats.
 - Agreed not to bound lat and lon values to Australia.
@@ -57,7 +57,8 @@
 - Explain what left means on Transfer side (facing or sitting on toilet)
 
 ### Presentation at cross-government open data meetup
-- 9:30-10:30 23 Nov 2016 at ABS Offices in your capital city.
+- Earl will present this work at next meetup
+- 9:30-10:30 Brisbane time 23 Nov 2016 at ABS Offices in your capital city.
 
 
 
