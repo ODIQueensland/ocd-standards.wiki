@@ -73,7 +73,7 @@
 - Earl to arrange next meeting
 - Earl will present this work at the cross-government open data meetup (23 Nov 2016) 9:30-10:30am Brisbane time at ABS Office. Slides will be available here when developed
 
-## Meeting 5 (tba)
+## Meeting 5 (week starting 21 Nov 2016)
 - Review Action items
 - Discuss common reference data and "schema snippets"
 - Update on Stops specification
