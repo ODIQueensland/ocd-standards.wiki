@@ -33,9 +33,8 @@
 - ~~**Bonus Action**: Stephen to create [json schema for toilet specification](https://github.com/ODIQueensland/toilets)~~
 
 ## Actions for Meeting 5 (tba)
-- Any action items not struck out above.
+- Any action items not struck out above (especially providing sample data).
 - Earl to arrange next meeting
-- All to provide sample toilet data
 - Stephen G. to create email group / [discussion forum](https://ask.theodi.org.au/c/open-data-standards). Invitations will be sent soon.
 - Derek to provide conceptual model from interns. Andrew to review this for potential to start defining schema snippets
 - Steve B. to discuss common reference data (e.g. roads, parks, property boundaries, venues)
