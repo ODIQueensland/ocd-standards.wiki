@@ -71,12 +71,7 @@
  - Andrew to get GitHub pages work by doing a Push to trigger the build.
 - ~~add link to~~ PAS standard http://www.bsigroup.com/en-GB/smart-cities/ 
 - Earl to arrange next meeting
-
- 
-## Cross-government open data meetup (23 Nov 2016)
-- Earl will present this work at the next meetup
-- 9:30-10:30 Brisbane time at ABS Office.
-- Slides will be available here when developed
+- Earl will present this work at the cross-government open data meetup (23 Nov 2016) 9:30-10:30am Brisbane time at ABS Office. Slides will be available here when developed
 
 ## Meeting 5 (tba)
 
