@@ -18,7 +18,7 @@
 - Jason and Stephen to continue to define [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS).
 - ~~Andrew to enhance information on geographic data in consultation with Open Council Standards. (see [new page](https://github.com/ODIQueensland/ocd-standards/wiki/Understanding-point-data) in this wiki)~~
 - ~~Brentyn and Derek to talk with Steve Bennett re: working together.~~ 
-- **Bonus Action** [Write schemas for other Open Council Data Standards](https://github.com/OpenCouncilData/ocd-standards/issues/7) and collaborate on how this may be integrated into the OCD Standards.
+- ~~Bonus Action [Write schemas for other Open Council Data Standards](https://github.com/OpenCouncilData/ocd-standards/issues/7) and collaborate on how this may be integrated into the OCD Standards. Deferred given move to "schema snippets"~~
 
 ## Meeting 4 (2 Nov 2016)
 - ~~Earl to arrange next meeting.~~ 
