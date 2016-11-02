@@ -37,7 +37,7 @@
 - Earl to arrange next meeting
 - Derek to provide conceptual model from interns
 - All to provide sample toilet data
-- Stephen G. to create email group / [discussion](https://ask.theodi.org.au/c/open-data-standards). Invitations will be sent soon
+- Stephen G. to create email group / [discussion forum](https://ask.theodi.org.au/c/open-data-standards). Invitations will be sent soon.
 - Steve B. to discuss common reference data (e.g. roads, parks, property boundaries, venues)
   - many things hang off this reference data - let's agree these as a start to defining schema snippets
 - comment on Andrew's pages ([here](https://github.com/ODIQueensland/ocd-standards/wiki/Understanding-point-data) and [here](https://github.com/ODIQueensland/ocd-standards/wiki/Open-Data-Principles))
@@ -57,11 +57,9 @@
 - Explain what left means on `transfer-side` (facing or sitting on toilet)
 - Renato suggested that opening hours needs to be more flexible. Team to review how [Good Relations](http://www.heppnetz.de/ontologies/goodrelations/v1.html#OpeningHoursSpecification) do it.
  
-
-
 ### Presentation at cross-government open data meetup
 - Earl will present this work at next meetup
-- 9:30-10:30 Brisbane time 23 Nov 2016 at ABS Offices in your capital city.
+- 9:30-10:30 Brisbane time, 23 Nov 2016 at ABS Offices in your capital city.
 
 
 
