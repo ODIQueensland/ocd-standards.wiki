@@ -40,7 +40,7 @@
 - Stephen G. to create email group / [discussion](https://ask.theodi.org.au/c/open-data-standards). Invitations will be sent soon
 - Steve B. to discuss common reference data (e.g. roads, parks, property boundaries, venues)
   - many things hang off this reference data - let's agree these as a start to defining schema snippets
-- comment on Andrew's pages (here and here)
+- comment on Andrew's pages ([here](https://github.com/ODIQueensland/ocd-standards/wiki/Understanding-point-data)and here)
 - ~~add link to~~ PAS standard http://www.bsigroup.com/en-GB/smart-cities/ 
 
 ### Toilet specification
