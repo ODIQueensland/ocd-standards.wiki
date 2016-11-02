@@ -29,6 +29,6 @@
   - place
   - opening times
   - facilities.
-- Stephen, Jason to brief Travis on [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS). (27 Nov 2016)
+- ~~ Stephen, Jason to brief Travis on [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS). (27 Nov 2016) ~~
 - Derek to arrange meeting with Travis and Stephen on Stops data.
 - ~~**Bonus Action**: Stephen to create [json schema for toilet specification](https://github.com/ODIQueensland/toilets)~~ 
