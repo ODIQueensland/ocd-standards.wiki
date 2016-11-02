@@ -42,7 +42,8 @@ It has 4. steps:
 - Queensland Rail
 
 ## Existing data
-Sources of information about public transport accessibility in Queensland: 
+
+[Analysis of data]() using these sources of information about public transport accessibility in Queensland: 
 
 ### Bus Stops
 * Brisbane [data](https://www.data.brisbane.qld.gov.au/data/dataset/brisbane-bus-stops) includes accessibility attributes
