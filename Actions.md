@@ -37,7 +37,7 @@
 - Earl to arrange next meeting
 - Derek to provide conceptual model from interns
 - All to provide sample toilet data
-- create email group 
+- ~~Stephen to create email group / [discussion](https://ask.theodi.org.au/c/open-data-standards)~~ Invitations will be sent soon
 - discuss common reference data (e.g. roads, parks, property boundaries, venues)
   - many things hang off this reference data - let's agree these as a start to defining schema snippets
 - comment on Andrew's pages
@@ -56,8 +56,8 @@
   - Break out lower level details (hoist, table, etc.)
 - Explain what left means on Transfer side (facing or sitting on toilet)
 
-### Presentation at open data meetup
-- 9:30-10:30 23 Nov 2016 
+### Presentation at cross-government open data meetup
+- 9:30-10:30 23 Nov 2016 at ABS Offices in your capital city.
 
 
 
