@@ -74,6 +74,11 @@
 - Earl will present this work at the cross-government open data meetup (23 Nov 2016) 9:30-10:30am Brisbane time at ABS Office. Slides will be available here when developed
 
 ## Meeting 5 (tba)
+- Review Action items
+- Discuss common reference data and "schema snippets"
+- Update on Stops specification
+- Finalise review of toilet specification
+
 
 
  
