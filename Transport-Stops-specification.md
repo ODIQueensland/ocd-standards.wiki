@@ -1,7 +1,5 @@
 This page contains stuff related to developing the Transport Stops specification. 
 
-Earl is leading this stream. 
-
 It has 4. steps: 
 
 1. [Research standards](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#1-research-specification)
