@@ -67,7 +67,7 @@
 - Renato suggested that opening hours needs to be more flexible. Team to review how [Good Relations](http://www.heppnetz.de/ontologies/goodrelations/v1.html#OpeningHoursSpecification) do it.
 - Stephen G. to create email group / [discussion forum](https://ask.theodi.org.au/c/open-data-standards). Invitations will be sent soon.
 - Derek to provide conceptual model from interns. Andrew to review this for potential to start defining schema snippets
-- Steve B. to discuss common reference data (e.g. roads, parks, property boundaries, venues)
+- Steve B. to discuss common reference data (e.g. roads, parks, property boundaries, venues) at next meeting
   - many things hang off this reference data - let's agree these as a start to defining schema snippets
 - All comment on Andrew's pages ([here](https://github.com/ODIQueensland/ocd-standards/wiki/Understanding-point-data) and [here](https://github.com/ODIQueensland/ocd-standards/wiki/Open-Data-Principles))
  - Andrew to get GitHub pages work by doing a Push to trigger the build.
@@ -76,10 +76,11 @@
 - Earl will present this work at the cross-government open data meetup (23 Nov 2016) 9:30-10:30am Brisbane time at ABS Office. Slides will be available here when developed
 
 ## Meeting 5 (week starting 21 Nov 2016)
-- Review Action items
-- Discuss common reference data and "schema snippets"
-- Update on Stops specification
-- Finalise review of toilet specification
+- Review Action items (Earl)
+- Discuss common reference data and "schema snippets" (Steve B)
+- Update on Stops specification (Stephen G)
+- Finalise review of toilet specification (Earl)
+- other business
 
 
 
