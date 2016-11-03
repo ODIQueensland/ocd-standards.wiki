@@ -1,6 +1,6 @@
 This page contains stuff related to developing the Transport Stops specification. 
 
-It has 4. steps: 
+It has 4 steps: 
 
 1. [Research standards](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#1-research-specification)
 2. [Define specification](https://github.com/ODIQueensland/ocd-standards/wiki/Transport-Stops-specification#2-define-specification)
