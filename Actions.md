@@ -65,7 +65,7 @@
 - Any actions not struck out above (especially providing sample data).
 - Stephen G and Earl to update toilet spreadsheet to reflect review.
 - Renato suggested that opening hours needs to be more flexible. Team to review how [Good Relations](http://www.heppnetz.de/ontologies/goodrelations/v1.html#OpeningHoursSpecification) do it.
-- Stephen G. to create email group / [discussion forum](https://ask.theodi.org.au/c/open-data-standards). Invitations will be sent soon.
+- Stephen G. to create ~~email group~~ / [discussion forum](https://ask.theodi.org.au/c/projects/accessibility-standards). Invitations will be sent soon.
 - Derek to provide conceptual model from interns. Andrew to review this for potential to start defining schema snippets
 - Steve B. to discuss common reference data (e.g. roads, parks, property boundaries, venues) at next meeting
   - many things hang off this reference data - let's agree these as a start to defining schema snippets
