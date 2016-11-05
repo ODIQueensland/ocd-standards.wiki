@@ -3,7 +3,7 @@
 - [Meeting 3](https://github.com/ODIQueensland/ocd-standards/wiki/Actions#meeting-3-13-oct-2016)
 - [Meeting 4](https://github.com/ODIQueensland/ocd-standards/wiki/Actions#meeting-4-2-nov-2016)
 
-
+Discussions in-between meeting are held in the [forum](https://ask.theodi.org.au/c/projects/accessibility-standards).
 ***
 
 
