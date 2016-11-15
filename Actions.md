@@ -58,13 +58,14 @@ Discussions in-between meeting are held in the [forum](https://ask.theodi.org.au
 - Consider `Lighting` as an attribute (and potential reusable schema snippet). (added in sheet)
 - Consider separate `adult_change_facility` (Yes | No) and `changing_place` (Blue | Green)
   - Break out lower level details (hoist, table, etc.)
-- Explain what left means on `transfer-side` (facing or sitting on toilet? Tracey to find out) 
+ 
 
 
 ### Actions
 - Any actions not struck out above (especially providing sample data).
 - ~~Stephen G to update [toilet spreadsheet](https://docs.google.com/spreadsheets/d/1TB4e6D-CJhfcFY5tt9iOnxf_MuGt4sbF_E9AMoLInjI/edit?usp=sharing) to reflect review.~~ Yellow items still need review by team.
 - Renato suggested that opening hours needs to be more flexible. Team to review how [Good Relations](http://www.heppnetz.de/ontologies/goodrelations/v1.html#OpeningHoursSpecification) do it.
+- Explain what left means on `transfer-side` (facing or sitting on toilet? Tracey to find out)
 - ~~Stephen G. to create~~ [discussion forum](https://ask.theodi.org.au/c/projects/accessibility-standards). ~~Invitations will be sent soon~~.
 - Derek to provide conceptual model from interns. Andrew to review this for potential to start defining schema snippets
 - Steve B. to discuss common reference data (e.g. roads, parks, property boundaries, venues) at next meeting
