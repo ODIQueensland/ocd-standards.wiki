@@ -63,7 +63,7 @@ Discussions in-between meeting are held in the [forum](https://ask.theodi.org.au
 
 ### Actions
 - Any actions not struck out above (especially providing sample data).
-- Stephen G and Earl to update [toilet spreadsheet](https://docs.google.com/spreadsheets/d/1TB4e6D-CJhfcFY5tt9iOnxf_MuGt4sbF_E9AMoLInjI/edit?usp=sharing) to reflect review.
+- ~~Stephen G to update [toilet spreadsheet](https://docs.google.com/spreadsheets/d/1TB4e6D-CJhfcFY5tt9iOnxf_MuGt4sbF_E9AMoLInjI/edit?usp=sharing) to reflect review.~~ Yellow items still need review by team.
 - Renato suggested that opening hours needs to be more flexible. Team to review how [Good Relations](http://www.heppnetz.de/ontologies/goodrelations/v1.html#OpeningHoursSpecification) do it.
 - Stephen G. to create [discussion forum](https://ask.theodi.org.au/c/projects/accessibility-standards). ~~Invitations will be sent soon~~.
 - Derek to provide conceptual model from interns. Andrew to review this for potential to start defining schema snippets
