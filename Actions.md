@@ -74,7 +74,7 @@ Discussions in-between meeting are held in the [forum](https://ask.theodi.org.au
  - Andrew to get GitHub pages work by doing a Push to trigger the build.
 - ~~add link to~~ PAS standard http://www.bsigroup.com/en-GB/smart-cities/ 
 - Earl to arrange next meeting
-- Earl will present this work at the cross-government open data meetup (23 Nov 2016) 9:30-10:30am Brisbane time at ABS Office. Slides will be available here when developed
+- Earl will present this work at the cross-government open data meetup (23 Nov 2016) 9:30-10:30am Brisbane time at ABS Office. [Slides available here](https://drive.google.com/open?id=0B9sFGUvj0u1WV0lzam1RSDA1OEViZUlLal9KMlUzZXE3S1FN).
 
 ## Meeting 5 (week starting 21 Nov 2016?)
 - Review Action items (Earl)
