@@ -43,7 +43,7 @@ Discussions in-between meeting are held in the [forum](https://ask.theodi.org.au
 - ~~Stephen, Jason to brief Travis on [json table schema and data package for the GTFS public transport data](https://github.com/Stephen-Gates/GTFS). (27 Oct 2016)~~
 - ~~Derek to arrange meeting with Travis, Stephen, Johannes and Thuan on Stops data. (3 Nov 2016)~~
   - ~~BCC sharing metadata~~
-  - Stephen creating [analysis of stops data](https://docs.google.com/spreadsheets/d/1plW7Q8_zwfgb8FWDzTESBV0vaqcsWNVSYCQ-hgJX2t0/edit?usp=sharing)
+  - Derek/Stephen creating [analysis of stops data](https://docs.google.com/spreadsheets/d/1plW7Q8_zwfgb8FWDzTESBV0vaqcsWNVSYCQ-hgJX2t0/edit?usp=sharing)
 - ~~**Bonus Action**: Stephen to create [json schema for toilet specification](https://github.com/ODIQueensland/toilets)~~
 
 ## Meeting 4 (2 Nov 2016)
