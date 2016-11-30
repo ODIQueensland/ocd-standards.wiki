@@ -79,7 +79,7 @@ Discussions in-between meeting are held in the [forum](https://ask.theodi.org.au
 ## Meeting 5 (tba)
 - Review Action items (Earl)
 - Discuss common reference data and "schema snippets" (Steve B)
-- Update on Stops specification (Stephen G)
+- Update on Stops specification (Derek / Stephen G)
 - Finalise review of toilet specification (Earl)
 - other business
 
